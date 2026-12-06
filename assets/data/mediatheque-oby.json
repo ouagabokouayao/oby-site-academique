@@ -2214,6 +2214,60 @@
     ]
   },
   {
+    "id": "ersuma-graduation-cmo-2026",
+    "titre": "ERSUMA / OHADA — Cérémonie de graduation 2025–2026",
+    "annee": "2026",
+    "lieu": "ERSUMA, Porto-Novo",
+    "categorie": "evenement-academique",
+    "typeMedia": "photographie-evenement",
+    "evenementLie": "ERSUMA / OHADA — Cérémonie de graduation 2025–2026",
+    "pageLiee": "participation.html?id=ersuma-graduation-cmo-2026",
+    "fichier": "assets/img/media/events/ersuma-graduation-cmo-2026/oby_ersuma_graduation_cmo_2026_01.webp",
+    "statut": "public-valide",
+    "description": "Cérémonie de graduation de l’ERSUMA, le 19 novembre 2026 à Porto-Novo (Bénin), comme lauréat de la première promotion du Certificat en médiation OHADA.",
+    "alt": "Cinq participants en toge et toque devant le panneau de la cérémonie de graduation de l’ERSUMA et de l’OHADA.",
+    "legende": "Devant le panneau de la cérémonie de graduation de l’ERSUMA, Porto-Novo, 19 novembre 2026.",
+    "largeur": 1400,
+    "hauteur": 1043,
+    "galerie": [
+      {
+        "fichier": "assets/img/media/events/ersuma-graduation-cmo-2026/oby_ersuma_graduation_cmo_2026_02.webp",
+        "alt": "Participant assis de face, en toge et toque, parmi d’autres participants pendant la cérémonie de graduation.",
+        "legende": "Pendant la cérémonie de graduation de l’ERSUMA, Porto-Novo, 19 novembre 2026.",
+        "largeur": 1011,
+        "hauteur": 1400
+      },
+      {
+        "fichier": "assets/img/media/events/ersuma-graduation-cmo-2026/oby_ersuma_graduation_cmo_2026_03.webp",
+        "alt": "Participant de trois quarts, en toge et toque, pendant la cérémonie de graduation.",
+        "legende": "Pendant la cérémonie de graduation, Porto-Novo, 19 novembre 2026.",
+        "largeur": 1011,
+        "hauteur": 1400
+      },
+      {
+        "fichier": "assets/img/media/events/ersuma-graduation-cmo-2026/oby_ersuma_graduation_cmo_2026_04.webp",
+        "alt": "Trois participants portant l’étole de l’ERSUMA devant le panneau de graduation.",
+        "legende": "Devant le panneau de graduation de l’ERSUMA, Porto-Novo, 19 novembre 2026.",
+        "largeur": 1400,
+        "hauteur": 1011
+      },
+      {
+        "fichier": "assets/img/media/events/ersuma-graduation-cmo-2026/oby_ersuma_graduation_cmo_2026_05.webp",
+        "alt": "Deux participants en toge et étole et une personne en costume, à l’extérieur du lieu de la cérémonie.",
+        "legende": "Rencontre à l’extérieur, en marge de la cérémonie, Porto-Novo, 19 novembre 2026.",
+        "largeur": 774,
+        "hauteur": 1032
+      },
+      {
+        "fichier": "assets/img/media/events/ersuma-graduation-cmo-2026/oby_ersuma_graduation_cmo_2026_06.webp",
+        "alt": "Cinq participants en toge et toque devant le panneau de l’ERSUMA et de l’OHADA, dans un second cadrage.",
+        "legende": "Vue collective devant le panneau de l’ERSUMA et de l’OHADA, Porto-Novo, 19 novembre 2026.",
+        "largeur": 1400,
+        "hauteur": 1050
+      }
+    ]
+  },
+  {
     "id": "meetup-pepite-ete-2024",
     "titre": "Meet’up de l’été — PÉPITE Provence",
     "annee": "2024",
