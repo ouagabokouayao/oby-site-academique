@@ -3743,6 +3743,88 @@
     "date_canonique": "juillet 2026"
   },
   {
+    "id": "ersuma-graduation-cmo-2026",
+    "titre": "ERSUMA / OHADA — Cérémonie de graduation 2025–2026",
+    "tagline": "Médiation",
+    "meta": "Lauréat du Certificat en médiation OHADA · ERSUMA, Porto-Novo · 19 novembre 2026",
+    "ligne": "Cérémonie de graduation de l’ERSUMA, le 19 novembre 2026 à Porto-Novo (Bénin), comme lauréat de la première promotion du Certificat en médiation OHADA.",
+    "famille": "Différends",
+    "resume": "Cérémonie de graduation de l’ERSUMA, le 19 novembre 2026 à Porto-Novo (Bénin), comme lauréat de la première promotion du Certificat en médiation OHADA.",
+    "contexte": [
+      "L’École régionale supérieure de la magistrature de l’OHADA réunit, lors de sa cérémonie de graduation, les lauréats de ses formations diplômantes et certifiantes.",
+      "La participation porte sur la graduation au titre du Certificat en médiation OHADA, dont OUAGA Bokoua Yao est lauréat de la première promotion. La qualité en cause est celle de lauréat de cette formation : elle n’emporte aucun statut de médiateur professionnel certifié au-delà de ce que les documents établissent.",
+      "Cette cérémonie a donné sa conclusion institutionnelle au parcours mené à Abidjan en juillet 2026 — soutenance du travail de fin de formation, simulations pratiques et séquence de clôture."
+    ],
+    "themes": "médiation · OHADA · formation · graduation",
+    "sources": [],
+    "liens": [
+      {
+        "libelle": "Soutenance du travail de fin de formation, Abidjan, juillet 2026",
+        "url": "participation.html?id=ersuma-soutenance-cmo-2026"
+      },
+      {
+        "libelle": "Simulations pratiques de médiation, Abidjan, juillet 2026",
+        "url": "participation.html?id=ersuma-simulations-mediation-2026"
+      },
+      {
+        "libelle": "Clôture de la séquence de soutenances et de simulations, Abidjan, juillet 2026",
+        "url": "participation.html?id=ersuma-cloture-sequence-2026"
+      },
+      {
+        "libelle": "Voir le travail associé",
+        "url": "travaux-publications.html#cmo-ohada-mediation"
+      }
+    ],
+    "galerie": [
+      {
+        "fichier": "assets/img/media/events/ersuma-graduation-cmo-2026/oby_ersuma_graduation_cmo_2026_01.webp",
+        "alt": "Cinq participants en toge et toque devant le panneau de la cérémonie de graduation de l’ERSUMA et de l’OHADA.",
+        "legende": "Devant le panneau de la cérémonie de graduation de l’ERSUMA, Porto-Novo, 19 novembre 2026.",
+        "largeur": 1400,
+        "hauteur": 1043
+      },
+      {
+        "fichier": "assets/img/media/events/ersuma-graduation-cmo-2026/oby_ersuma_graduation_cmo_2026_02.webp",
+        "alt": "Participant assis de face, en toge et toque, parmi d’autres participants pendant la cérémonie de graduation.",
+        "legende": "Pendant la cérémonie de graduation de l’ERSUMA, Porto-Novo, 19 novembre 2026.",
+        "largeur": 1011,
+        "hauteur": 1400
+      },
+      {
+        "fichier": "assets/img/media/events/ersuma-graduation-cmo-2026/oby_ersuma_graduation_cmo_2026_03.webp",
+        "alt": "Participant de trois quarts, en toge et toque, pendant la cérémonie de graduation.",
+        "legende": "Pendant la cérémonie de graduation, Porto-Novo, 19 novembre 2026.",
+        "largeur": 1011,
+        "hauteur": 1400
+      },
+      {
+        "fichier": "assets/img/media/events/ersuma-graduation-cmo-2026/oby_ersuma_graduation_cmo_2026_04.webp",
+        "alt": "Trois participants portant l’étole de l’ERSUMA devant le panneau de graduation.",
+        "legende": "Devant le panneau de graduation de l’ERSUMA, Porto-Novo, 19 novembre 2026.",
+        "largeur": 1400,
+        "hauteur": 1011
+      },
+      {
+        "fichier": "assets/img/media/events/ersuma-graduation-cmo-2026/oby_ersuma_graduation_cmo_2026_05.webp",
+        "alt": "Deux participants en toge et étole et une personne en costume, à l’extérieur du lieu de la cérémonie.",
+        "legende": "Rencontre à l’extérieur, en marge de la cérémonie, Porto-Novo, 19 novembre 2026.",
+        "largeur": 774,
+        "hauteur": 1032
+      },
+      {
+        "fichier": "assets/img/media/events/ersuma-graduation-cmo-2026/oby_ersuma_graduation_cmo_2026_06.webp",
+        "alt": "Cinq participants en toge et toque devant le panneau de l’ERSUMA et de l’OHADA, dans un second cadrage.",
+        "legende": "Vue collective devant le panneau de l’ERSUMA et de l’OHADA, Porto-Novo, 19 novembre 2026.",
+        "largeur": 1400,
+        "hauteur": 1050
+      }
+    ],
+    "mediatheque": "mediatheque.html#ersuma-graduation-cmo-2026",
+    "famille_canonique": "Médiation, négociation & dialogue",
+    "fonction": "Académique",
+    "date_canonique": "19 novembre 2026"
+  },
+  {
     "id": "genies-en-herbe-ohada-2012",
     "titre": "4ᵉ Concours international « Génies en Herbe OHADA » — phase finale",
     "tagline": "Concours",
