@@ -1413,9 +1413,9 @@
     "titre": "Le devenir des plages : comprendre les transformations du littoral pour mieux agir",
     "tagline": "Littoral",
     "meta": "Participant · Erasmus+ TRACE / Institut des sciences de l’Océan (Aix-Marseille Université) · Forum du Technopôle de l’Arbois, Aix-en-Provence · 16 octobre 2026",
-    "ligne": "Participation au séminaire « Le devenir des plages », le 16 octobre 2026 à Aix-en-Provence, consacré aux connaissances scientifiques, usages et décisions d’adaptation du littoral.",
+    "ligne": "Participation au séminaire « Le devenir des plages : comprendre, anticiper, décider », le 16 octobre 2026 à Aix-en-Provence, consacré aux connaissances scientifiques, usages et décisions d’adaptation du littoral.",
     "famille": "Littoral",
-    "resume": "Retour personnel sur une journée de dialogue entre sciences du littoral, gestion côtière et décision publique, au Forum du Technopôle de l’Arbois.",
+    "resume": "Retour personnel sur le séminaire « Le devenir des plages : comprendre, anticiper, décider », organisé par François Sabatier et Sarah Thomas dans le cadre de l’Institut des sciences de l’Océan d’Aix-Marseille Université et du projet Erasmus+ TRACE, au Forum du Technopôle de l’Arbois, à Aix-en-Provence. Ce retour insiste sur l’intérêt de croiser le suivi des dynamiques sédimentaires, les scénarios d’évolution et les usages des plages pour éclairer les décisions d’adaptation.",
     "contexte": [
       "Une plage semble parfois familière au point de paraître immuable. On y vient pour marcher, se baigner, travailler, observer le paysage. Pourtant, derrière cette apparente continuité, les matériaux circulent, les courants redistribuent les sédiments, les tempêtes modifient les profils et les activités humaines pèsent sur les équilibres côtiers. Ce qui change n'est pas seulement une ligne sur une carte : c'est aussi la manière dont un territoire peut être habité, protégé, partagé et gouverné.",
       "Le vendredi 16 octobre 2026, j'ai participé au séminaire « Le devenir des plages », organisé au Forum du Technopôle de l'Arbois, à Aix-en-Provence, dans le cadre du projet européen Erasmus+ TRACE et de l'Institut des sciences de l'Océan d'Aix-Marseille Université. La journée réunissait des regards issus de la recherche, de la gestion du littoral, des collectivités, de l'ingénierie et d'autres milieux concernés par les transformations côtières. J'y ai assisté comme participant, avec un intérêt particulier pour la manière dont des connaissances de nature différente peuvent nourrir une décision publique.",
@@ -1448,12 +1448,12 @@
     "themes": "érosion côtière · dynamique sédimentaire · adaptation littorale · gouvernance · recherche appliquée · solutions fondées sur la nature",
     "sources": [
       {
-        "libelle": "Institut des sciences de l’Océan — séminaire",
-        "url": "https://institut-ocean.univ-amu.fr/fr/actualites/seminaire-devenir-plages-comprendre-anticiper-decider"
+        "libelle": "Programme officiel du séminaire (PDF)",
+        "url": "https://institut-ocean.univ-amu.fr/system/files/media-ressource/Programme.pdf"
       },
       {
-        "libelle": "Programme officiel du 16 octobre 2026",
-        "url": "https://institut-ocean.univ-amu.fr/system/files/media-ressource/Programme.pdf"
+        "libelle": "Institut des sciences de l’Océan — annonce « Le devenir des plages : comprendre, anticiper, décider »",
+        "url": "https://institut-ocean.univ-amu.fr/fr/actualites/seminaire-devenir-plages-comprendre-anticiper-decider"
       },
       {
         "libelle": "Aix-Marseille Université — journée d’études",
@@ -3205,6 +3205,34 @@
     "date_canonique": "22 janvier 2020"
   },
   {
+    "id": "abe-rencontre-directeur-general-2026",
+    "titre": "Rencontre avec le directeur général de l’Agence béninoise pour l’Environnement",
+    "tagline": "Institution",
+    "meta": "Prise de contact exploratoire · Agence béninoise pour l’Environnement, Cotonou · 17 novembre 2026",
+    "ligne": "Rencontre avec le Dr Jean Coba DOSSOUMOU, directeur général de l’Agence béninoise pour l’Environnement, le 17 novembre 2026 à Cotonou : une prise de contact exploratoire dans le cadre de ses activités de conseil et de recherche appliquée.",
+    "famille": "Afrique maritime",
+    "resume": "Rencontre avec le Dr Jean Coba DOSSOUMOU, directeur général de l’Agence béninoise pour l’Environnement, le 17 novembre 2026 à Cotonou : une prise de contact exploratoire dans le cadre de ses activités de conseil et de recherche appliquée.",
+    "contexte": [
+      "Le 17 novembre 2026, Bokoua Yao (Joseph) OUAGA a rencontré le Dr Jean Coba DOSSOUMOU, directeur général de l’Agence béninoise pour l’Environnement, dans les locaux de l’Agence à Cotonou. Il s’agissait d’une prise de contact exploratoire dans le cadre de ses activités de conseil et de recherche appliquée. L’échange a porté sur la pollution maritime, la gouvernance, le renforcement des capacités et les possibilités d’innovation appliquée aux besoins de l’Agence."
+    ],
+    "themes": "pollution maritime · gouvernance · renforcement des capacités · innovation appliquée",
+    "sources": [],
+    "liens": [],
+    "galerie": [
+      {
+        "fichier": "assets/img/media/events/abe-rencontre-directeur-general-2026/oby_abe_rencontre_directeur_general_2026_01.webp",
+        "alt": "Joseph OUAGA et Jean Coba DOSSOUMOU debout devant un panneau de l’Agence béninoise pour l’Environnement.",
+        "legende": "Joseph OUAGA et le Dr Jean Coba DOSSOUMOU dans les locaux de l’ABE, Cotonou, 17 novembre 2026.",
+        "largeur": 1050,
+        "hauteur": 1400
+      }
+    ],
+    "mediatheque": "mediatheque.html#abe-rencontre-directeur-general-2026",
+    "famille_canonique": "Mer, littoral & gouvernance",
+    "fonction": "Professionnelle",
+    "date_canonique": "17 novembre 2026"
+  },
+  {
     "id": "ocean-day-institut-ocean-2024",
     "titre": "Ocean Day #2 — « Les Métiers d’Avenir dans le domaine de la mer et de l’économie bleue »",
     "tagline": "Économie bleue",
@@ -4258,6 +4286,59 @@
     "famille_canonique": "Transmission & accompagnement",
     "fonction": "Académique + Professionnelle",
     "date_canonique": "12 octobre 2024"
+  },
+  {
+    "id": "ceremonie-d2e-pepite-provence-2026",
+    "titre": "Remise des diplômes des étudiants-entrepreneurs D2E — 5ᵉ cérémonie, promotion 2026",
+    "tagline": "Entrepreneuriat académique",
+    "meta": "Diplômé D2E · promotion 2026 · Pépite Provence et Aix-Marseille Université · Archives et Bibliothèque départementales Gaston-Defferre, Marseille · 9 décembre 2026",
+    "ligne": "Participation à la 5ᵉ cérémonie de remise des diplômes des étudiants-entrepreneurs, organisée par Pépite Provence et Aix-Marseille Université le 9 décembre 2026 à Marseille.",
+    "famille": "Innovation",
+    "resume": "Participation à la 5ᵉ cérémonie de remise des diplômes des étudiants-entrepreneurs, organisée par Pépite Provence et Aix-Marseille Université le 9 décembre 2026 à Marseille.",
+    "contexte": [
+      "La 5ᵉ cérémonie de remise des diplômes des étudiants-entrepreneurs a été organisée par Pépite Provence et Aix-Marseille Université aux Archives et Bibliothèque départementales Gaston-Defferre, à Marseille, le 9 décembre 2026. Elle avait pour thème « Les compétences : un capital stratégique au service de l’entrepreneur ».",
+      "La soirée a fait place à une table ronde, « Compétences et entrepreneuriat : peut-on apprendre à entreprendre ? », consacrée à la valeur des compétences et des diplômes dans un parcours entrepreneurial.",
+      "OUAGA Bokoua Yao y figurait parmi les diplômés D2E de la promotion 2026 ; il présente son diplôme sur la photographie de couverture."
+    ],
+    "themes": "entrepreneuriat académique · compétences · diplôme d’étudiant-entrepreneur · apprendre à entreprendre",
+    "sources": [],
+    "liens": [
+      {
+        "libelle": "Rentrée D2E1 — première session 2024/2025",
+        "url": "participation.html?id=rentree-d2e1-2024-2025"
+      },
+      {
+        "libelle": "Photographies de la cérémonie de décembre 2025",
+        "url": "mediatheque.html#ceremonie-d2e-pepite-provence-2025"
+      }
+    ],
+    "galerie": [
+      {
+        "fichier": "assets/img/media/events/ceremonie-d2e-pepite-provence-2026/oby_ceremonie_d2e_pepite_provence_2026_01.webp",
+        "alt": "Joseph OUAGA, étole bleue sur les épaules, tient son diplôme dans la salle de la cérémonie.",
+        "legende": "Portrait de Joseph OUAGA avec son diplôme lors de la cérémonie, Marseille, 9 décembre 2026.",
+        "largeur": 1050,
+        "hauteur": 1400
+      },
+      {
+        "fichier": "assets/img/media/events/ceremonie-d2e-pepite-provence-2026/oby_ceremonie_d2e_pepite_provence_2026_02.webp",
+        "alt": "Écran de la table ronde avec son titre, la date et le lieu.",
+        "legende": "Écran de la table ronde « Compétences et entrepreneuriat : peut-on apprendre à entreprendre ? », Marseille, 9 décembre 2026.",
+        "largeur": 1400,
+        "hauteur": 1050
+      },
+      {
+        "fichier": "assets/img/media/events/ceremonie-d2e-pepite-provence-2026/oby_ceremonie_d2e_pepite_provence_2026_03.webp",
+        "alt": "Écran de la cérémonie portant les logos d’Aix-Marseille Université et de Pépite Provence.",
+        "legende": "Écran d’ouverture de la 5ᵉ cérémonie de remise des diplômes des étudiants-entrepreneurs, Marseille, 9 décembre 2026.",
+        "largeur": 1400,
+        "hauteur": 1050
+      }
+    ],
+    "mediatheque": "mediatheque.html#ceremonie-d2e-pepite-provence-2026",
+    "famille_canonique": "Transmission & accompagnement",
+    "fonction": "Académique + Professionnelle",
+    "date_canonique": "9 décembre 2026"
   },
   {
     "id": "arbois-levee-fonds-investisseur-2025",
