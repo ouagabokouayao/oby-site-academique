@@ -4269,6 +4269,20 @@ main:focus {
   object-fit: cover;
 }
 
+/* Portrait en pied dont les visages occupent le haut du cadre : le recadrage
+   de la carte part du haut de l'image plutôt que de son centre. */
+.participation-visual.cadrage-haut img {
+  object-position: center top;
+}
+
+/* Titre d'une fiche de participation : pas de césure automatique. Sur petit
+   écran, la règle commune des titres de page coupait les mots
+   (« béni-noise », « pro-motion ») ; le titre passe à la ligne entre les mots,
+   ou sur un trait d'union déjà présent. */
+.page-hero h1[data-participation-titre] {
+  hyphens: manual;
+}
+
 .participation-card h3 {
   margin: 10px 0 8px;
   font-size: 1.32rem;
