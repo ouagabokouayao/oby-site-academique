@@ -17,3 +17,5 @@
   .agc-hero-grid .agc-hero-copy { grid-area:1 / 1; }
   .agc-hero-grid .agc-hero-figure { grid-area:1 / 2; }
 }
+
+.agc-ersuma-mark { display:block; width:clamp(8.9rem,15vw,12rem); max-width:100%; height:auto; margin:0 0 .72rem; }

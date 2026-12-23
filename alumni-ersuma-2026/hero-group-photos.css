@@ -1,2 +1,3 @@
-.agc-hero-figure.promotion-hero img { object-position:50% 54%; }
-.agc-hero-figure.soutenance-hero img { object-position:50% 65%; }
+.agc-hero-figure.promotion-hero img { object-position:50% 62%; height:clamp(12.2rem,18.3vw,15.4rem); }
+.agc-hero-figure.cv-promotion-hero img { object-position:50% 73%; }
+@media (max-width:680px) { .agc-hero-figure.promotion-hero img { height:clamp(11.25rem,47vw,14rem); } }
