@@ -780,7 +780,7 @@ def main():
     # Retirer une occurrence exacte du contrôle préserve l'interdiction partout ailleurs,
     # ainsi que le contrôle d'une occurrence dupliquée ou d'une variante non approuvée.
     mentions_bluewave = {
-        "index.html": '<p class="hero-subposition">Fondateur et président de BlueWave Solutions SASU</p>',
+        "index.html": '<p class="hero-subposition"><strong>Fondateur et président</strong><span>BlueWave Solutions SASU</span></p>',
         "profil.html": '<p><strong>Engagement professionnel actuel.</strong> Je suis fondateur et président de <a class="text-link" href="https://www.bluewavesolutions.fr/a-propos.html">BlueWave Solutions SASU</a>, bureau d’études consacré à la mer et au littoral. Mes publications et travaux de recherche restent présentés sur ce site personnel.</p>',
     }
     for path, text in sources_publiques:
