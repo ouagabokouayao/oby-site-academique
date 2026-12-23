@@ -15,7 +15,7 @@ REQUIRED_ROBOTS = {"noindex", "nofollow", "noarchive", "nosnippet"}
 # 16 pages historiques + recherche-droit-mer-golfe-guinee.html, les deux portes
 # Académique / Professionnelle, le détail d'une participation, puis le catalogue
 # « Idées & Analyses » et son gabarit de lecture, enfin le parcours en récits.
-EXPECTED_HTML_PAGES = 23
+EXPECTED_HTML_PAGES = 24
 RISK_TERMS = (
     "doctorant",
     "doctorat en cours",
@@ -794,10 +794,11 @@ def main():
     for path in portee_publique:
         if path.exists():
             sources_publiques.append((path.resolve(), path.read_text(encoding="utf-8")))
-    # Deux seuls emplacements approuvables pour la fonction de président.
+    # Emplacements précis de l’identité professionnelle dans les pages OBY.
     # Retirer une occurrence exacte du contrôle préserve l'interdiction partout ailleurs,
     # ainsi que le contrôle d'une occurrence dupliquée ou d'une variante non approuvée.
     mentions_bluewave = {
+        "experiences-professionnelles.html": '<p class="section-link"><strong>Activité actuelle :</strong> Fondateur et président de BlueWave Solutions SASU. <a class="text-link light" href="profil.html#parcours">Voir le profil</a></p>',
         "index.html": '<p class="hero-subposition"><strong>Fondateur et président</strong><span>BlueWave Solutions SASU</span></p>',
         "profil.html": '<p><strong>Engagement professionnel actuel.</strong> Je suis fondateur et président de BlueWave Solutions SASU, bureau d’études consacré à la mer et au littoral. Mes publications et travaux de recherche restent présentés sur ce site personnel.</p>\n          <p class="professional-link"><a href="https://www.bluewavesolutions.fr/a-propos.html">Découvrir BlueWave Solutions <span aria-hidden="true">↗</span></a></p>',
     }

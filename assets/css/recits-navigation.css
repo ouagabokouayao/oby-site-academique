@@ -1,0 +1,25 @@
+.analysis-layout.recits-layout {
+  grid-template-columns: minmax(0, 68ch);
+}
+.recits-renvois {
+  margin-block-start: 1.5rem;
+  padding-block-start: 1.05rem;
+  border-top: 1px solid #d6bd88;
+}
+.recits-renvois ul {
+  padding-inline-start: 1.1rem;
+  margin: 0;
+}
+.recits-renvois li + li {
+  margin-block-start: 0.3rem;
+}
+.recits-renvois a {
+  text-decoration: underline;
+  text-underline-offset: 0.14em;
+}
+@media (min-width: 1180px) {
+  .analysis-layout.recits-layout.has-toc {
+    grid-template-columns: minmax(0, 68ch) minmax(245px, 290px);
+    gap: clamp(36px, 4vw, 58px);
+  }
+}

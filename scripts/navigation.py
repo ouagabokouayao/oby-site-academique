@@ -31,6 +31,7 @@ RUBRIQUES = [
     ("Profil", "Profil", "profil.html", [
         ("Mon profil", "profil.html"),
         ("Parcours en récits", "parcours-recits.html"),
+        ("Expériences professionnelles", "experiences-professionnelles.html"),
         ("Participations & événements", "interventions.html"),
         ("Bourses, distinctions & accompagnements", "distinctions-bourses.html"),
         ("Réseaux, engagements & initiatives", "ecosysteme.html"),
