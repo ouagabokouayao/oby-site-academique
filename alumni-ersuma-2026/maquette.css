@@ -85,3 +85,28 @@ main{padding:clamp(1.4rem,4vw,2.6rem) 0}.grid{display:grid;grid-template-columns
   color: #e5c986;
   font: 700 clamp(1.35rem, 3.2vw, 2.5rem)/1.16 Georgia,serif;
 }
+.gallery-index {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1rem;
+  padding: 0 0 1.25rem;
+  margin: 0;
+  list-style: none;
+}
+.gallery-index a { display: inline-flex; align-items: center; min-height: 44px; }
+.agc-gallery {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 1.05rem;
+}
+.agc-poster { min-width: 0; scroll-margin-top: 1rem; }
+.agc-poster:target { outline: 3px solid #9a7630; outline-offset: 3px; }
+.agc-poster figure { margin: 0.8rem 0 0; }
+.agc-poster .poster-link { display: block; min-height: 0; }
+.agc-poster img { display: block; width: 100%; height: auto; border-radius: 0.35rem; }
+.agc-poster .poster-actions { display: flex; flex-wrap: wrap; gap: 0 0.8rem; }
+.agc-poster .poster-actions a { font-size: 0.9rem; }
+@media (max-width: 860px) {
+  .agc-gallery { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 580px) { .agc-gallery { grid-template-columns: 1fr; } }
