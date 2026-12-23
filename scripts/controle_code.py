@@ -8,8 +8,8 @@
 - CSS : accolades équilibrées et propriétés personnalisées (`var(--…)`)
   toutes définies.
 - JavaScript : syntaxe vérifiée par `node --check` quand Node est présent.
-- Politique de sécurité : chaque page porte la même Content-Security-Policy,
-  et aucune ne contient de style ou de script en ligne qu'elle bloquerait.
+- Politique de sécurité : aucune source externe hors exception Matomo exacte
+  en connect-src sur les pages mesurées, aucun style ou script en ligne bloqué.
 """
 
 import argparse
@@ -39,6 +39,10 @@ CSP = (
     "font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; "
     "form-action 'self'"
 )
+
+
+CSP_MATOMO = CSP.replace("connect-src 'self';", "connect-src 'self' https://ouagabokouayao.matomo.cloud;")
+BALISE_AUDIENCE = '<script defer src="assets/js/audience-oby.js?v=oby-audience-v1"></script>'
 
 
 def fichiers_suivis(racine):
@@ -94,8 +98,14 @@ def controler_csp(racine, erreurs):
     for page in sorted(racine.glob("*.html")):
         texte = page.read_text(encoding="utf-8")
         politiques = re.findall(r'<meta http-equiv="Content-Security-Policy" content="([^"]*)"', texte)
-        if politiques != [CSP]:
+        # Les mentions permettent de s’opposer sans contacter Matomo ;
+        # la page 404 ne doit ni charger la mesure ni ouvrir de connexion.
+        inclut_mesure = page.name not in {'404.html', 'mentions-legales.html'} and texte.count(BALISE_AUDIENCE) == 1
+        attendue = CSP_MATOMO if inclut_mesure else CSP
+        if politiques != [attendue]:
             erreurs.append(("CSP_ABSENTE_OU_DIFFERENTE", page.name, f"{len(politiques)} politique(s)"))
+        if page.name == '404.html' and BALISE_AUDIENCE in texte:
+            erreurs.append(("MESURE_SUR_404", page.name, "la mesure n'a pas sa place sur les pages d'erreur"))
         if re.search(r"\sstyle=\"", texte):
             erreurs.append(("STYLE_EN_LIGNE", page.name, "attribut style bloqué par la CSP"))
         if re.search(r"<style[\s>]", texte):
