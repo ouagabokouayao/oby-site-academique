@@ -263,7 +263,12 @@ def main():
     if len(pages) != EXPECTED_HTML_PAGES:
         add(errors, "HTML_PAGE_COUNT", root, f"Expected {EXPECTED_HTML_PAGES} root HTML pages, found {len(pages)}")
 
-    for page in pages:
+    agc_dir = root / "alumni-ersuma-2026"
+    agc_names = {"index.html", "profession-de-foi.html", "mes-propositions.html", "prospectus.html"}
+    agc_pages = sorted(agc_dir.glob("*.html"))
+    if agc_dir.exists() and {page.name for page in agc_pages} != agc_names:
+        add(errors, "AGC_PAGE_SET", agc_dir, "Les quatre pages AGC attendues doivent être présentes.")
+    for page in pages + agc_pages:
         try:
             parser, text = parse_page(page)
             parsed_pages[page.resolve()] = parser
@@ -287,6 +292,17 @@ def main():
         robot_tokens = {token.strip().lower() for value in robot_values for token in value.split(",")}
         if len(robot_values) != 1 or not REQUIRED_ROBOTS.issubset(robot_tokens):
             add(errors, "NOINDEX_GUARD", page, f"Expected one robots meta with {sorted(REQUIRED_ROBOTS)}, got {robot_values}")
+        if page.parent == agc_dir:
+            canonique = "https://www.ouagabokouayao.com/alumni-ersuma-2026/"
+            if page.name != "index.html":
+                canonique += page.name
+            if parser.canonicals != [canonique]:
+                add(errors, "AGC_CANONICAL", page, canonique)
+            attendus = agc_names - {page.name}
+            if not attendus.issubset(set(parser.links)):
+                add(errors, "AGC_LINKS", page, "Les trois autres pages AGC doivent être accessibles.")
+            if '<script defer src="../assets/js/audience-oby.js?v=oby-audience-v1"></script>' not in text:
+                add(errors, "AGC_AUDIENCE", page, "Balise de mesure locale manquante.")
         if len(parser.skip_links) != 1:
             add(errors, "SKIP_LINK_COUNT", page, f"Expected 1 skip link, found {len(parser.skip_links)}")
         for before, after in zip(parser.headings, parser.headings[1:]):
@@ -351,6 +367,8 @@ def main():
         import domaine
         base = domaine.ADRESSE
         listees = set(re.findall(r"<loc>([^<]+)</loc>", sitemap_path.read_text(encoding="utf-8")))
+        if any("/alumni-ersuma-2026/" in adresse for adresse in listees):
+            add(errors, "AGC_IN_SITEMAP", sitemap_path, "Les pages de candidature restent hors sitemap.")
         gabarits = {"404.html", "analyse.html", "participation.html"}
         for page in pages:
             adresse = base if page.name == "index.html" else base + page.name
@@ -806,6 +824,7 @@ def main():
         "status": "FAIL" if errors else "PASS",
         "root": str(root),
         "html_pages": len(pages),
+        "agc_html_pages": len(agc_pages),
         "json_files": len(json_files),
         "errors": errors,
         "warnings": warnings,

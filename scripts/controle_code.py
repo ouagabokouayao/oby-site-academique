@@ -95,12 +95,14 @@ def controler_js(racine, erreurs):
 
 
 def controler_csp(racine, erreurs):
-    for page in sorted(racine.glob("*.html")):
+    pages_agc = sorted((racine / "alumni-ersuma-2026").glob("*.html"))
+    for page in sorted(racine.glob("*.html")) + pages_agc:
         texte = page.read_text(encoding="utf-8")
         politiques = re.findall(r'<meta http-equiv="Content-Security-Policy" content="([^"]*)"', texte)
         # Les mentions permettent de s’opposer sans contacter Matomo ;
         # la page 404 ne doit ni charger la mesure ni ouvrir de connexion.
-        inclut_mesure = page.name not in {'404.html', 'mentions-legales.html'} and texte.count(BALISE_AUDIENCE) == 1
+        balise = BALISE_AUDIENCE if page not in pages_agc else BALISE_AUDIENCE.replace('src="assets/', 'src="../assets/')
+        inclut_mesure = page.name not in {'404.html', 'mentions-legales.html'} and texte.count(balise) == 1
         attendue = CSP_MATOMO if inclut_mesure else CSP
         if politiques != [attendue]:
             erreurs.append(("CSP_ABSENTE_OU_DIFFERENTE", page.name, f"{len(politiques)} politique(s)"))
