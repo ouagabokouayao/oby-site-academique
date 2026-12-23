@@ -265,9 +265,10 @@ def main():
 
     agc_dir = root / "alumni-ersuma-2026"
     agc_names = {"index.html", "profession-de-foi.html", "mes-propositions.html", "cv-associatif.html", "mediatheque.html"}
+    agc_archive = {"prospectus.html"}
     agc_pages = sorted(agc_dir.glob("*.html"))
-    if agc_dir.exists() and {page.name for page in agc_pages} != agc_names:
-        add(errors, "AGC_PAGE_SET", agc_dir, "Les cinq pages AGC attendues doivent être présentes.")
+    if agc_dir.exists() and {page.name for page in agc_pages} != agc_names | agc_archive:
+        add(errors, "AGC_PAGE_SET", agc_dir, "Les cinq rubriques et la page de transition AGC doivent être présentes.")
     for page in pages + agc_pages:
         try:
             parser, text = parse_page(page)
@@ -299,9 +300,12 @@ def main():
             if parser.canonicals != [canonique]:
                 add(errors, "AGC_CANONICAL", page, canonique)
             attendus = agc_names - {page.name}
-            if not attendus.issubset(set(parser.links)):
+            if page.name in agc_archive:
+                if set(parser.links) != {"#contenu", "mediatheque.html"} or "audience-oby.js" in text or "<img" in text:
+                    add(errors, "AGC_ARCHIVE", page, "La transition doit seulement orienter vers la médiathèque, sans visuel ni mesure.")
+            elif not attendus.issubset(set(parser.links)):
                 add(errors, "AGC_LINKS", page, "Les quatre autres pages AGC doivent être accessibles.")
-            if '<script defer src="../assets/js/audience-oby.js?v=oby-audience-v1"></script>' not in text:
+            if page.name in agc_names and '<script defer src="../assets/js/audience-oby.js?v=oby-audience-v1"></script>' not in text:
                 add(errors, "AGC_AUDIENCE", page, "Balise de mesure locale manquante.")
         if len(parser.skip_links) != 1:
             add(errors, "SKIP_LINK_COUNT", page, f"Expected 1 skip link, found {len(parser.skip_links)}")
