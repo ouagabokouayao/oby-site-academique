@@ -1,0 +1,6 @@
+.candidate-overview { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); align-items:start; gap:1rem clamp(1.25rem,4vw,2.4rem); margin-bottom:1.55rem; }
+.candidate-overview .agc-heading { margin-top:0; }
+.candidate-overview .candidate-role { font-weight:700; margin:.45rem 0 .75rem; }
+.candidate-overview > div > :last-child,.candidate-proof > :last-child { margin-bottom:0; }
+.candidate-overview .candidate-proof { height:auto; border-left:3px solid #9a7630; padding:1.1rem 1.25rem; }
+@media (max-width:680px) { .candidate-overview { grid-template-columns:1fr; } }
