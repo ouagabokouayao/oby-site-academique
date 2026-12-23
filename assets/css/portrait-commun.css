@@ -1,0 +1,21 @@
+/* Même fichier et même cadre 4:5 que le portrait de présentation BlueWave. */
+.official-portrait.shared-site-portrait,
+.page-hero-visual.page-hero-portrait.shared-site-portrait {
+  aspect-ratio: 4 / 5;
+}
+
+.hero-panel .official-portrait.shared-site-portrait img,
+.page-hero-portrait.shared-site-portrait img {
+  object-fit: contain;
+  object-position: center;
+}
+
+/* Profil ERSUMA : cadrage 4:5 au-dessus des mains, sans modifier l’original. */
+.ceremony-profile-portrait img {
+  position: absolute;
+  width: 132%;
+  max-width: none;
+  height: auto;
+  left: -23%;
+  top: -1.5%;
+}

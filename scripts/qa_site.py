@@ -776,7 +776,17 @@ def main():
     for path in portee_publique:
         if path.exists():
             sources_publiques.append((path.resolve(), path.read_text(encoding="utf-8")))
+    # Deux seuls emplacements approuvables pour la fonction de président.
+    # Retirer une occurrence exacte du contrôle préserve l'interdiction partout ailleurs,
+    # ainsi que le contrôle d'une occurrence dupliquée ou d'une variante non approuvée.
+    mentions_bluewave = {
+        "index.html": '<p class="hero-subposition">Fondateur et président de BlueWave Solutions SASU</p>',
+        "profil.html": '<p><strong>Engagement professionnel actuel.</strong> Je suis fondateur et président de <a class="text-link" href="https://www.bluewavesolutions.fr/a-propos.html">BlueWave Solutions SASU</a>, bureau d’études consacré à la mer et au littoral. Mes publications et travaux de recherche restent présentés sur ce site personnel.</p>',
+    }
     for path, text in sources_publiques:
+        mention = mentions_bluewave.get(path.relative_to(root).as_posix())
+        if mention:
+            text = text.replace(mention, "", 1)
         lowered = text.casefold()
         for name in ASSOCIATED_STRUCTURES:
             if name.casefold() in lowered:
