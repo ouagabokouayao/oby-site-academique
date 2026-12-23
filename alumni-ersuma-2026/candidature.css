@@ -1,6 +1,17 @@
 .candidate-overview { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); align-items:start; gap:1rem clamp(1.25rem,4vw,2.4rem); margin-bottom:1.55rem; }
 .candidate-overview .agc-heading { margin-top:0; }
-.candidate-overview .candidate-role { font-weight:700; margin:.45rem 0 .75rem; }
+.candidate-overview .candidate-role {
+  margin:.85rem 0 .75rem;
+  padding:.9rem clamp(.85rem,3vw,1.25rem);
+  border-inline-start:4px solid var(--gold);
+  border-radius:.4rem;
+  background:var(--navy);
+  color:var(--ivory);
+  line-height:1.35;
+}
+.candidate-role span,.candidate-role strong { display:block; }
+.candidate-role .candidate-role-label { color:var(--gold); font-size:.85rem; font-weight:700; }
+.candidate-role strong { margin:.25rem 0 .35rem; font-size:clamp(1.2rem,2.4vw,1.55rem); line-height:1.2; }
 .candidate-overview > div > :last-child,.candidate-proof > :last-child { margin-bottom:0; }
 .candidate-overview .candidate-proof { height:auto; border-left:3px solid #9a7630; padding:1.1rem 1.25rem; }
 @media (max-width:680px) { .candidate-overview { grid-template-columns:1fr; } }
