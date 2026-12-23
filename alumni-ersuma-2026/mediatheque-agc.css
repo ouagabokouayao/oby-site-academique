@@ -19,5 +19,7 @@
 @media (max-width:520px) { .agc-albums,#entraide + .agc-albums { grid-template-columns:1fr; } }
 
 .agc-album img.group-portrait { object-position:50% 25%; }
-.agc-album img.group-table { object-position:50% 51%; }
+.agc-album img.agc-la-haye { object-position:50% 32%; }
+.agc-album img.agc-hambourg { object-position:50% 59%; }
+.agc-album img.agc-simulation { object-position:50% 24%; }
 .agc-album img.amu-duo { object-position:50% 34%; }
