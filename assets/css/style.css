@@ -5182,3 +5182,35 @@ a.analysis-collection .analysis-card-meta::after {
 .grid-espace-haut {
   margin-top: 28px;
 }
+
+/* Indices persistants pour les liens textuels, indépendants du survol. */
+main :is(p, li, dd) a[href]:not(:is(.button, .path, .card, .analysis-collection)),
+main a.text-link[href],
+main :is(.participation-card, .analysis-card) h3 a[href],
+main a.card[href] :is(h2, h3),
+.site-footer .footer-links a[href] {
+  text-decoration-line: underline;
+  text-decoration-thickness: 0.075em;
+  text-underline-offset: 0.16em;
+}
+
+main :is(p, li, dd) a.text-link:not(:is(.section-link, .professional-link) a) {
+  display: inline;
+  border-bottom: 0;
+}
+
+.professional-link {
+  margin-top: 0.65rem;
+}
+
+.professional-link a {
+  font-weight: 750;
+}
+
+main a[href]:focus-visible,
+.site-header a[href]:focus-visible,
+.site-footer a[href]:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 2px #fff, 0 0 0 5px #172f43;
+}

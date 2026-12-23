@@ -781,7 +781,7 @@ def main():
     # ainsi que le contrôle d'une occurrence dupliquée ou d'une variante non approuvée.
     mentions_bluewave = {
         "index.html": '<p class="hero-subposition"><strong>Fondateur et président</strong><span>BlueWave Solutions SASU</span></p>',
-        "profil.html": '<p><strong>Engagement professionnel actuel.</strong> Je suis fondateur et président de <a class="text-link" href="https://www.bluewavesolutions.fr/a-propos.html">BlueWave Solutions SASU</a>, bureau d’études consacré à la mer et au littoral. Mes publications et travaux de recherche restent présentés sur ce site personnel.</p>',
+        "profil.html": '<p><strong>Engagement professionnel actuel.</strong> Je suis fondateur et président de BlueWave Solutions SASU, bureau d’études consacré à la mer et au littoral. Mes publications et travaux de recherche restent présentés sur ce site personnel.</p>\n          <p class="professional-link"><a href="https://www.bluewavesolutions.fr/a-propos.html">Découvrir BlueWave Solutions <span aria-hidden="true">↗</span></a></p>',
     }
     for path, text in sources_publiques:
         mention = mentions_bluewave.get(path.relative_to(root).as_posix())
