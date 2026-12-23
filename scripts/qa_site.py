@@ -264,10 +264,10 @@ def main():
         add(errors, "HTML_PAGE_COUNT", root, f"Expected {EXPECTED_HTML_PAGES} root HTML pages, found {len(pages)}")
 
     agc_dir = root / "alumni-ersuma-2026"
-    agc_names = {"index.html", "profession-de-foi.html", "mes-propositions.html", "prospectus.html"}
+    agc_names = {"index.html", "profession-de-foi.html", "mes-propositions.html", "cv-associatif.html", "mediatheque.html"}
     agc_pages = sorted(agc_dir.glob("*.html"))
     if agc_dir.exists() and {page.name for page in agc_pages} != agc_names:
-        add(errors, "AGC_PAGE_SET", agc_dir, "Les quatre pages AGC attendues doivent être présentes.")
+        add(errors, "AGC_PAGE_SET", agc_dir, "Les cinq pages AGC attendues doivent être présentes.")
     for page in pages + agc_pages:
         try:
             parser, text = parse_page(page)
@@ -300,7 +300,7 @@ def main():
                 add(errors, "AGC_CANONICAL", page, canonique)
             attendus = agc_names - {page.name}
             if not attendus.issubset(set(parser.links)):
-                add(errors, "AGC_LINKS", page, "Les trois autres pages AGC doivent être accessibles.")
+                add(errors, "AGC_LINKS", page, "Les quatre autres pages AGC doivent être accessibles.")
             if '<script defer src="../assets/js/audience-oby.js?v=oby-audience-v1"></script>' not in text:
                 add(errors, "AGC_AUDIENCE", page, "Balise de mesure locale manquante.")
         if len(parser.skip_links) != 1:
