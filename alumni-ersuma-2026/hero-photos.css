@@ -12,3 +12,8 @@
 
 .agc-hero-figure.group-hero img { object-position:50% 30%; }
 .agc-hero-figure.simulation-hero img { object-position:50% 61%; }
+
+@media (min-width:681px) {
+  .agc-hero-grid .agc-hero-copy { grid-area:1 / 1; }
+  .agc-hero-grid .agc-hero-figure { grid-area:1 / 2; }
+}
