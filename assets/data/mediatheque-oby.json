@@ -533,8 +533,8 @@
       },
       {
         "fichier": "assets/img/media/events/indemer-monaco-2025/oby_indemer_monaco_2025_09.webp",
-        "alt": "Groupe de participants devant la signalétique du Colloque INDEMER à Monaco en 2025.",
-        "legende": "Participants devant la signalétique du colloque, 2025."
+        "alt": "Photo de groupe devant le panneau du colloque de l’INDEMER sur les usages de la mer.",
+        "legende": "Avec Tidiani Couma, secrétaire général de l’INDEMER, Philippe Gautier, greffier de la CIJ, et Vladimir Jares, directeur de la Division des affaires maritimes et du droit de la mer de l’ONU, en marge du colloque de Monaco des 8 et 9 mai 2025."
       },
       {
         "fichier": "assets/img/media/events/indemer-monaco-2025/oby_indemer_monaco_2025_10.webp",
@@ -709,19 +709,6 @@
     "fichier": "assets/img/media/placeholder-portrait-oby.svg",
     "statut": "media-non-publie",
     "description": "Portrait public conservé hors ligne tant qu’il n’est pas autorisé."
-  },
-  {
-    "id": "identite-partage-oby",
-    "titre": "Identité académique OBY",
-    "annee": "2026",
-    "lieu": "",
-    "categorie": "portrait-identite",
-    "typeMedia": "support",
-    "evenementLie": "",
-    "pageLiee": "index.html",
-    "fichier": "assets/img/social/oby-og-image.png",
-    "statut": "public-valide",
-    "description": "Image publique de partage et d'identité académique du site OBY."
   },
   {
     "id": "obligation-proteger-milieu-marin-monaco-2023",
@@ -1206,14 +1193,9 @@
     "legende": "Rendez-vous de l’Expertise consacré à la sécurisation des océans, Paris, 24 janvier 2019.",
     "galerie": [
       {
-        "fichier": "assets/img/media/events/expertise-france-oceans-economie-bleue-2019/oby_expertise_france_oceans_economie_bleue_2019_02.webp",
+        "fichier": "assets/img/media/events/expertise-france-oceans-economie-bleue-2019/oby_expertise_france_oceans_economie_bleue_2019_03.webp",
         "alt": "OUAGA Bokoua Yao et deux participants en marge des Rendez-vous de l’Expertise.",
         "legende": "En marge des Rendez-vous de l’Expertise, Paris, janvier 2019."
-      },
-      {
-        "fichier": "assets/img/media/events/expertise-france-oceans-economie-bleue-2019/oby_expertise_france_oceans_economie_bleue_2019_03.webp",
-        "alt": "OUAGA Bokoua Yao avec des participants lors d’un événement consacré aux océans et à l’économie bleue, Expertise France, 2019.",
-        "legende": "Moment d’échange lors d’un événement consacré aux océans et à l’économie bleue, Expertise France, en 2019."
       },
       {
         "fichier": "assets/img/media/events/expertise-france-oceans-economie-bleue-2019/oby_expertise_france_oceans_economie_bleue_2019_04.webp",
@@ -1222,11 +1204,6 @@
       },
       {
         "fichier": "assets/img/media/events/expertise-france-oceans-economie-bleue-2019/oby_expertise_france_oceans_economie_bleue_2019_05.webp",
-        "alt": "Photographie — Les Rendez-vous de l’Expertise — « Sécuriser les océans pour favoriser l’économie bleue ? »",
-        "legende": "Photographie complémentaire — Les Rendez-vous de l’Expertise — « Sécuriser les océans pour favoriser l’économie bleue ? »."
-      },
-      {
-        "fichier": "assets/img/media/events/expertise-france-oceans-economie-bleue-2019/oby_expertise_france_oceans_economie_bleue_2019_06.webp",
         "alt": "Photographie — Les Rendez-vous de l’Expertise — « Sécuriser les océans pour favoriser l’économie bleue ? »",
         "legende": "Photographie complémentaire — Les Rendez-vous de l’Expertise — « Sécuriser les océans pour favoriser l’économie bleue ? »."
       },
@@ -1810,18 +1787,13 @@
       },
       {
         "fichier": "assets/img/media/events/tidm-hambourg-2019/oby_tidm_hambourg_2019_04.webp",
-        "alt": "OUAGA Bokoua Yao avec d’autres participants dans une salle du Tribunal international du droit de la mer à Hambourg.",
-        "legende": "Photographie de groupe au Tribunal international du droit de la mer, Hambourg, 2019."
+        "alt": "Participants à la 4e Hamburg International Environmental Law Conference, suivie dans le cadre du stage au Tribunal international du droit de la mer.",
+        "legende": "4e Hamburg International Environmental Law Conference (HIELC), Bucerius Law School, Hambourg, 4–5 avril 2019, suivie dans le cadre du stage au Tribunal international du droit de la mer."
       },
       {
         "fichier": "assets/img/media/events/tidm-hambourg-2019/oby_tidm_hambourg_2019_05.webp",
         "alt": "Photographie — Stage au Tribunal international du droit de la mer",
         "legende": "Photographie complémentaire — Stage au Tribunal international du droit de la mer."
-      },
-      {
-        "fichier": "assets/img/media/events/tidm-hambourg-2019/oby_tidm_hambourg_2019_06.webp",
-        "alt": "Participants à la 4e Hamburg International Environmental Law Conference, suivie dans le cadre du stage au Tribunal international du droit de la mer.",
-        "legende": "4e Hamburg International Environmental Law Conference (HIELC), Bucerius Law School, Hambourg, 4–5 avril 2019, suivie dans le cadre du stage au Tribunal international du droit de la mer."
       },
       {
         "fichier": "assets/img/media/events/tidm-hambourg-2019/oby_tidm_hambourg_2019_07.webp",
@@ -1845,11 +1817,6 @@
       },
       {
         "fichier": "assets/img/media/events/tidm-hambourg-2019/oby_tidm_hambourg_2019_11.webp",
-        "alt": "Photographie — Stage au Tribunal international du droit de la mer",
-        "legende": "Photographie complémentaire — Stage au Tribunal international du droit de la mer."
-      },
-      {
-        "fichier": "assets/img/media/events/tidm-hambourg-2019/oby_tidm_hambourg_2019_12.webp",
         "alt": "Photographie — Stage au Tribunal international du droit de la mer",
         "legende": "Photographie complémentaire — Stage au Tribunal international du droit de la mer."
       }
@@ -1877,16 +1844,6 @@
       },
       {
         "fichier": "assets/img/media/events/cij-audiences-ukraine-russie-2019/oby_cij_audiences_ukraine_russie_2019_03.webp",
-        "alt": "Photographie — Audiences à la Cour internationale de Justice — Ukraine c. Fédération de Russie",
-        "legende": "Photographie complémentaire — Audiences à la Cour internationale de Justice — Ukraine c. Fédération de Russie."
-      },
-      {
-        "fichier": "assets/img/media/events/cij-audiences-ukraine-russie-2019/oby_cij_audiences_ukraine_russie_2019_04.webp",
-        "alt": "Photographie — Audiences à la Cour internationale de Justice — Ukraine c. Fédération de Russie",
-        "legende": "Photographie complémentaire — Audiences à la Cour internationale de Justice — Ukraine c. Fédération de Russie."
-      },
-      {
-        "fichier": "assets/img/media/events/cij-audiences-ukraine-russie-2019/oby_cij_audiences_ukraine_russie_2019_05.webp",
         "alt": "Photographie — Audiences à la Cour internationale de Justice — Ukraine c. Fédération de Russie",
         "legende": "Photographie complémentaire — Audiences à la Cour internationale de Justice — Ukraine c. Fédération de Russie."
       },
@@ -1928,24 +1885,14 @@
         "legende": "Photographie complémentaire — Cours d’hiver de l’Académie de droit international de La Haye."
       },
       {
-        "fichier": "assets/img/media/events/academie-la-haye-cours-hiver-2020/oby_academie_la_haye_cours_hiver_2020_04.webp",
-        "alt": "Photographie — Cours d’hiver de l’Académie de droit international de La Haye",
-        "legende": "Photographie complémentaire — Cours d’hiver de l’Académie de droit international de La Haye."
-      },
-      {
         "fichier": "assets/img/media/events/academie-la-haye-cours-hiver-2020/oby_academie_la_haye_cours_hiver_2020_05.webp",
         "alt": "Photographie — Cours d’hiver de l’Académie de droit international de La Haye",
         "legende": "Photographie complémentaire — Cours d’hiver de l’Académie de droit international de La Haye."
       },
       {
-        "fichier": "assets/img/media/events/academie-la-haye-cours-hiver-2020/oby_academie_la_haye_cours_hiver_2020_06.webp",
-        "alt": "Photographie — Cours d’hiver de l’Académie de droit international de La Haye",
-        "legende": "Photographie complémentaire — Cours d’hiver de l’Académie de droit international de La Haye."
-      },
-      {
         "fichier": "assets/img/media/events/academie-la-haye-cours-hiver-2020/oby_academie_la_haye_cours_hiver_2020_07.webp",
-        "alt": "Photographie — Cours d’hiver de l’Académie de droit international de La Haye",
-        "legende": "Photographie complémentaire — Cours d’hiver de l’Académie de droit international de La Haye."
+        "alt": "OUAGA Bokoua Yao et Yves Daudet devant le panneau de l’Académie de droit international de La Haye.",
+        "legende": "Avec le professeur Yves Daudet, alors président du Curatorium de l’Académie de droit international de La Haye, lors des Cours d’hiver, janvier 2020."
       },
       {
         "fichier": "assets/img/media/events/academie-la-haye-cours-hiver-2020/oby_academie_la_haye_cours_hiver_2020_08.webp",
@@ -2055,11 +2002,6 @@
         "legende": "Photographie complémentaire — Stage en cabinet d’avocat."
       },
       {
-        "fichier": "assets/img/media/events/stage-cabinet-me-oukhelifa-2022-2023/oby_stage_cabinet_me_oukhelifa_2022_2023_07.webp",
-        "alt": "Photographie — Stage en cabinet d’avocat",
-        "legende": "Photographie complémentaire — Stage en cabinet d’avocat."
-      },
-      {
         "fichier": "assets/img/media/events/stage-cabinet-me-oukhelifa-2022-2023/oby_stage_cabinet_me_oukhelifa_2022_2023_08.webp",
         "alt": "Photographie — Stage en cabinet d’avocat",
         "legende": "Photographie complémentaire — Stage en cabinet d’avocat."
@@ -2102,14 +2044,9 @@
         "legende": "Photographie complémentaire — ERSUMA / OHADA — soutenance du travail de fin de formation en médiation."
       },
       {
-        "fichier": "assets/img/media/events/ersuma-soutenance-cmo-2026/oby_ersuma_soutenance_cmo_2026_04.webp",
-        "alt": "Photographie — ERSUMA / OHADA — soutenance du travail de fin de formation en médiation",
-        "legende": "Photographie complémentaire — ERSUMA / OHADA — soutenance du travail de fin de formation en médiation."
-      },
-      {
         "fichier": "assets/img/media/events/ersuma-soutenance-cmo-2026/oby_ersuma_soutenance_cmo_2026_05.webp",
-        "alt": "Photographie — ERSUMA / OHADA — soutenance du travail de fin de formation en médiation",
-        "legende": "Photographie complémentaire — ERSUMA / OHADA — soutenance du travail de fin de formation en médiation."
+        "alt": "Deux participants devant un support projeté pendant les soutenances.",
+        "legende": "Devant un support projeté, lors de la séquence des soutenances du Certificat de médiateur OHADA, Abidjan, juillet 2026."
       },
       {
         "fichier": "assets/img/media/events/ersuma-soutenance-cmo-2026/oby_ersuma_soutenance_cmo_2026_06.webp",
@@ -2118,13 +2055,8 @@
       },
       {
         "fichier": "assets/img/media/events/ersuma-soutenance-cmo-2026/oby_ersuma_soutenance_cmo_2026_07.webp",
-        "alt": "Photographie — ERSUMA / OHADA — soutenance du travail de fin de formation en médiation",
-        "legende": "Photographie complémentaire — ERSUMA / OHADA — soutenance du travail de fin de formation en médiation."
-      },
-      {
-        "fichier": "assets/img/media/events/ersuma-soutenance-cmo-2026/oby_ersuma_soutenance_cmo_2026_08.webp",
-        "alt": "Photographie — ERSUMA / OHADA — soutenance du travail de fin de formation en médiation",
-        "legende": "Photographie complémentaire — ERSUMA / OHADA — soutenance du travail de fin de formation en médiation."
+        "alt": "OUAGA Bokoua Yao devant le Centre d’arbitrage et de médiation.",
+        "legende": "OUAGA Bokoua Yao devant le Centre d’arbitrage et de médiation, dans le cadre de la séquence des soutenances du Certificat de médiateur OHADA, Abidjan, juillet 2026."
       },
       {
         "fichier": "assets/img/media/events/ersuma-soutenance-cmo-2026/oby_ersuma_soutenance_cmo_2026_09.webp",
@@ -2165,18 +2097,13 @@
       },
       {
         "fichier": "assets/img/media/events/ersuma-simulations-mediation-2026/oby_ersuma_simulations_mediation_2026_04.webp",
-        "alt": "Photographie — ERSUMA / OHADA — simulations pratiques de médiation",
-        "legende": "Photographie complémentaire — ERSUMA / OHADA — simulations pratiques de médiation."
-      },
-      {
-        "fichier": "assets/img/media/events/ersuma-simulations-mediation-2026/oby_ersuma_simulations_mediation_2026_05.webp",
-        "alt": "Photographie — ERSUMA / OHADA — simulations pratiques de médiation",
-        "legende": "Photographie complémentaire — ERSUMA / OHADA — simulations pratiques de médiation."
+        "alt": "Participants réunis autour d’une table pendant une simulation.",
+        "legende": "Participants réunis autour d’une table lors d’une simulation de médiation commerciale, ERSUMA, Abidjan, juillet 2026."
       },
       {
         "fichier": "assets/img/media/events/ersuma-simulations-mediation-2026/oby_ersuma_simulations_mediation_2026_06.webp",
-        "alt": "Photographie — ERSUMA / OHADA — simulations pratiques de médiation",
-        "legende": "Photographie complémentaire — ERSUMA / OHADA — simulations pratiques de médiation."
+        "alt": "Une table de travail avec les participants à une simulation.",
+        "legende": "Une table de travail lors d’une simulation de médiation commerciale, ERSUMA, Abidjan, juillet 2026."
       },
       {
         "fichier": "assets/img/media/events/ersuma-simulations-mediation-2026/oby_ersuma_simulations_mediation_2026_07.webp",
@@ -2190,8 +2117,8 @@
       },
       {
         "fichier": "assets/img/media/events/ersuma-simulations-mediation-2026/oby_ersuma_simulations_mediation_2026_09.webp",
-        "alt": "Photographie — ERSUMA / OHADA — simulations pratiques de médiation",
-        "legende": "Photographie complémentaire — ERSUMA / OHADA — simulations pratiques de médiation."
+        "alt": "Participants et documents répartis autour de la table.",
+        "legende": "Participants et documents de travail autour de la table pendant la séquence de simulations de médiation commerciale, Abidjan, juillet 2026."
       },
       {
         "fichier": "assets/img/media/events/ersuma-simulations-mediation-2026/oby_ersuma_simulations_mediation_2026_10.webp",
@@ -2200,8 +2127,8 @@
       },
       {
         "fichier": "assets/img/media/events/ersuma-simulations-mediation-2026/oby_ersuma_simulations_mediation_2026_11.webp",
-        "alt": "Photographie — ERSUMA / OHADA — simulations pratiques de médiation",
-        "legende": "Photographie complémentaire — ERSUMA / OHADA — simulations pratiques de médiation."
+        "alt": "Dossiers et ordinateurs ouverts sur la table de travail.",
+        "legende": "Séance de travail avec dossiers et ordinateurs ouverts, dans le cadre des simulations de médiation commerciale de l’ERSUMA, Abidjan, juillet 2026."
       },
       {
         "fichier": "assets/img/media/events/ersuma-simulations-mediation-2026/oby_ersuma_simulations_mediation_2026_12.webp",
@@ -2241,11 +2168,6 @@
         "legende": "Photographie complémentaire — ERSUMA / OHADA — clôture de la séquence de soutenances et de simulations."
       },
       {
-        "fichier": "assets/img/media/events/ersuma-cloture-sequence-2026/oby_ersuma_cloture_sequence_2026_05.webp",
-        "alt": "Photographie — ERSUMA / OHADA — clôture de la séquence de soutenances et de simulations",
-        "legende": "Photographie complémentaire — ERSUMA / OHADA — clôture de la séquence de soutenances et de simulations."
-      },
-      {
         "fichier": "assets/img/media/events/ersuma-cloture-sequence-2026/oby_ersuma_cloture_sequence_2026_06.webp",
         "alt": "Photographie — ERSUMA / OHADA — clôture de la séquence de soutenances et de simulations",
         "legende": "Photographie complémentaire — ERSUMA / OHADA — clôture de la séquence de soutenances et de simulations."
@@ -2279,36 +2201,36 @@
     "fichier": "assets/img/media/events/ersuma-graduation-cmo-2026/oby_ersuma_graduation_cmo_2026_01.webp",
     "statut": "public-valide",
     "description": "Cérémonie de graduation de l’ERSUMA, le 19 novembre 2026 à Porto-Novo (Bénin), comme lauréat de la première promotion du Certificat en médiation OHADA.",
-    "alt": "Cinq participants en toge et toque devant le panneau de la cérémonie de graduation de l’ERSUMA et de l’OHADA.",
-    "legende": "Devant le panneau de la cérémonie de graduation de l’ERSUMA, Porto-Novo, 19 novembre 2026.",
+    "alt": "Lauréats en tenue de cérémonie devant le panneau de l’ERSUMA.",
+    "legende": "Lauréats en tenue de cérémonie devant le panneau de graduation de l’ERSUMA, Porto-Novo, 19 novembre 2026.",
     "largeur": 1400,
     "hauteur": 1043,
     "galerie": [
       {
         "fichier": "assets/img/media/events/ersuma-graduation-cmo-2026/oby_ersuma_graduation_cmo_2026_02.webp",
-        "alt": "Participant assis de face, en toge et toque, parmi d’autres participants pendant la cérémonie de graduation.",
-        "legende": "Pendant la cérémonie de graduation de l’ERSUMA, Porto-Novo, 19 novembre 2026.",
+        "alt": "OUAGA Bokoua Yao en toge, assis parmi les lauréats.",
+        "legende": "OUAGA Bokoua Yao en toge, parmi les lauréats réunis pour la cérémonie de graduation de l’ERSUMA, Porto-Novo, 19 novembre 2026.",
         "largeur": 1011,
         "hauteur": 1400
       },
       {
         "fichier": "assets/img/media/events/ersuma-graduation-cmo-2026/oby_ersuma_graduation_cmo_2026_03.webp",
-        "alt": "Participant de trois quarts, en toge et toque, pendant la cérémonie de graduation.",
-        "legende": "Pendant la cérémonie de graduation, Porto-Novo, 19 novembre 2026.",
+        "alt": "OUAGA Bokoua Yao en toge, assis parmi les lauréats.",
+        "legende": "OUAGA Bokoua Yao en toge, parmi les lauréats réunis pour la cérémonie de graduation de l’ERSUMA, Porto-Novo, 19 novembre 2026.",
         "largeur": 1011,
         "hauteur": 1400
       },
       {
         "fichier": "assets/img/media/events/ersuma-graduation-cmo-2026/oby_ersuma_graduation_cmo_2026_04.webp",
-        "alt": "Trois participants portant l’étole de l’ERSUMA devant le panneau de graduation.",
-        "legende": "Devant le panneau de graduation de l’ERSUMA, Porto-Novo, 19 novembre 2026.",
+        "alt": "Trois lauréats en toge devant le panneau de graduation.",
+        "legende": "Trois lauréats en toge devant le panneau de graduation de l’ERSUMA, Porto-Novo, 19 novembre 2026.",
         "largeur": 1400,
         "hauteur": 1011
       },
       {
         "fichier": "assets/img/media/events/ersuma-graduation-cmo-2026/oby_ersuma_graduation_cmo_2026_05.webp",
-        "alt": "Deux participants en toge et étole et une personne en costume, à l’extérieur du lieu de la cérémonie.",
-        "legende": "Rencontre à l’extérieur, en marge de la cérémonie, Porto-Novo, 19 novembre 2026.",
+        "alt": "Trois lauréats en tenue de cérémonie posent à l’extérieur.",
+        "legende": "Trois lauréats en tenue de cérémonie à l’extérieur, en marge de la graduation de l’ERSUMA, Porto-Novo, 19 novembre 2026.",
         "largeur": 774,
         "hauteur": 1032
       },
@@ -2463,16 +2385,11 @@
     "galerie": [
       {
         "fichier": "assets/img/media/events/genies-en-herbe-ohada-2012/oby_genies_en_herbe_ohada_2012_02.webp",
-        "alt": "OUAGA Bokoua Yao lisant un document au pupitre du greffier pendant le concours.",
-        "legende": "Lecture au pupitre du greffier, concours « Génies en Herbe OHADA », 2012."
+        "alt": "Lecture au pupitre pendant le concours « Génies en Herbe OHADA ».",
+        "legende": "Lecture au pupitre dans le rôle de greffier fictif, concours « Génies en Herbe OHADA », 2012."
       },
       {
         "fichier": "assets/img/media/events/genies-en-herbe-ohada-2012/oby_genies_en_herbe_ohada_2012_03.webp",
-        "alt": "Photographie — 4ᵉ Concours international « Génies en Herbe OHADA » — phase finale",
-        "legende": "Photographie complémentaire — 4ᵉ Concours international « Génies en Herbe OHADA » — phase finale."
-      },
-      {
-        "fichier": "assets/img/media/events/genies-en-herbe-ohada-2012/oby_genies_en_herbe_ohada_2012_04.webp",
         "alt": "Photographie — 4ᵉ Concours international « Génies en Herbe OHADA » — phase finale",
         "legende": "Photographie complémentaire — 4ᵉ Concours international « Génies en Herbe OHADA » — phase finale."
       },
@@ -2517,11 +2434,6 @@
         "fichier": "assets/img/media/events/moot-court-droits-homme-2012/oby_moot_court_droits_homme_2012_03.webp",
         "alt": "Photographie — Concours interuniversitaire de plaidoirie en droits de l’homme",
         "legende": "Photographie complémentaire — Concours interuniversitaire de plaidoirie en droits de l’homme."
-      },
-      {
-        "fichier": "assets/img/media/events/moot-court-droits-homme-2012/oby_moot_court_droits_homme_2012_04.webp",
-        "alt": "Photographie — Concours interuniversitaire de plaidoirie en droits de l’homme",
-        "legende": "Photographie complémentaire — Concours interuniversitaire de plaidoirie en droits de l’homme."
       }
     ]
   },
@@ -2562,16 +2474,6 @@
       },
       {
         "fichier": "assets/img/media/events/grand-lahou-trait-cote-2017/oby_grand_lahou_trait_cote_2017_06.webp",
-        "alt": "Photographie — Sortie de terrain — dynamique du trait de côte à Grand-Lahou",
-        "legende": "Photographie complémentaire — Sortie de terrain — dynamique du trait de côte à Grand-Lahou."
-      },
-      {
-        "fichier": "assets/img/media/events/grand-lahou-trait-cote-2017/oby_grand_lahou_trait_cote_2017_07.webp",
-        "alt": "Photographie — Sortie de terrain — dynamique du trait de côte à Grand-Lahou",
-        "legende": "Photographie complémentaire — Sortie de terrain — dynamique du trait de côte à Grand-Lahou."
-      },
-      {
-        "fichier": "assets/img/media/events/grand-lahou-trait-cote-2017/oby_grand_lahou_trait_cote_2017_08.webp",
         "alt": "Photographie — Sortie de terrain — dynamique du trait de côte à Grand-Lahou",
         "legende": "Photographie complémentaire — Sortie de terrain — dynamique du trait de côte à Grand-Lahou."
       }
@@ -3132,8 +3034,8 @@
       },
       {
         "fichier": "assets/img/media/events/soiree-alumni-amu-2024/oby_soiree_alumni_amu_2024_07.webp",
-        "alt": "Vue complémentaire de « Grande Soirée Alumni Aix-Marseille Université » — photographie 7.",
-        "legende": "Photographie complémentaire — Grande Soirée Alumni Aix-Marseille Université."
+        "alt": "OUAGA Bokoua Yao et Éric Berton lors de la Grande Soirée Alumni.",
+        "legende": "OUAGA Bokoua Yao et Éric Berton, alors président d’Aix-Marseille Université, lors de la Grande Soirée Alumni, à Marseille, le 2 décembre 2024."
       },
       {
         "fichier": "assets/img/media/events/soiree-alumni-amu-2024/oby_soiree_alumni_amu_2024_08.webp",
