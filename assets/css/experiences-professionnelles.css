@@ -1,0 +1,83 @@
+.page-hero.experience-hero {
+  padding-block: clamp(2.4rem, 5vw, 4.65rem);
+}
+.experience-hero-grid {
+  display: grid;
+  align-items: center;
+  gap: clamp(1.2rem, 4vw, 3.75rem);
+  grid-template-columns: minmax(0, 1fr);
+}
+.experience-hero .experience-intro h1 {
+  margin-block: 0.4rem 0.75rem;
+  font-size: clamp(2.25rem, 4vw, 3.95rem);
+  line-height: 1.05;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+.experience-hero .experience-intro p:last-child {
+  max-width: 39ch;
+  margin-bottom: 0;
+}
+.experience-signature {
+  width: 100%;
+  max-width: 36rem;
+  padding: clamp(1rem, 2.4vw, 1.65rem);
+  background: #fff;
+  color: #102536;
+  border-radius: 0.6rem;
+  border-top: 4px solid #00a6a6;
+}
+.experience-signature h2 {
+  margin: 0 0 0.95rem;
+  color: #43566a;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.experience-signature .signature-identite {
+  display: grid;
+  grid-template-columns: minmax(85px, 30%) minmax(0, 1fr);
+  gap: 0.75rem;
+  align-items: center;
+}
+.experience-signature .signature-identite img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.experience-signature .signature-nom {
+  min-width: 0;
+  padding-inline-start: 0.75rem;
+  border-inline-start: 2px solid #00a6a6;
+  overflow-wrap: anywhere;
+}
+.experience-signature .signature-nom strong { font-size: 1.12rem; }
+.experience-hero .experience-signature p {
+  margin: 0;
+  color: #102536;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+.experience-hero .experience-signature .signature-domaine { margin: 0.95rem 0 0.65rem; }
+.experience-signature .signature-liens {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-wrap: anywhere;
+}
+.experience-signature .signature-liens a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  min-height: 36px;
+  color: #076370;
+  font-weight: 650;
+}
+@media (min-width: 860px) {
+  .experience-hero-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(290px, 0.86fr);
+  }
+  .experience-signature {
+    justify-self: end;
+  }
+}
