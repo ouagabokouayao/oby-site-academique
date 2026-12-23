@@ -117,7 +117,10 @@ def rendre_menu(page):
                       f'aria-controls="{ident}" data-nav-sub-toggle>'
                       f'<span class="visually-hidden">Afficher les pages : {_e(complet)}</span></button>')
         lignes.append(f'            <ul class="nav-submenu" id="{ident}">')
-        for libelle, cible in sous_pages:
+        entrees = list(sous_pages)
+        if principale == "profil.html":
+            entrees.insert(1, ("AGC Alumni ERSUMA", "alumni-ersuma-2026/"))
+        for libelle, cible in entrees:
             lignes.append(f'              <li><a href="{cible}"{_courant(cible, page)}>{_e(libelle)}</a></li>')
         lignes.append("            </ul>")
         lignes.append("          </li>")

@@ -1,0 +1,19 @@
+.hero-copy .hero-agc {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 0.8rem;
+  margin: 0.95rem 0 0;
+  color: #f2dfad;
+  font-size: 0.94rem;
+}
+.hero-copy .hero-agc a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  font-weight: 750;
+}
+.hero-copy .hero-agc time {
+  color: #f6f3ea;
+}
