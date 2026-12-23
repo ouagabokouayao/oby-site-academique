@@ -4,7 +4,6 @@
 .agc-hero-figure { margin:0; }
 .agc-hero-figure img { display:block; width:100%; height:clamp(11rem,17vw,14rem); border-radius:.4rem; object-fit:cover; object-position:50% 46%; }
 .agc-hero-figure.portrait-hero img { object-position:50% 16%; }
-.agc-hero-figure figcaption { margin-top:.4rem; color:#f4e3ba; line-height:1.35; font-size:.78rem; }
 @media (max-width:680px) {
   .agc-hero-grid { grid-template-columns:1fr; gap:.9rem; }
   .agc-hero-figure img { height:clamp(10rem,43vw,13.5rem); }
@@ -18,4 +17,14 @@
   .agc-hero-grid .agc-hero-figure { grid-area:1 / 2; }
 }
 
-.agc-ersuma-mark { display:block; width:clamp(8.9rem,15vw,12rem); max-width:100%; height:auto; margin:0 0 .72rem; }
+
+/* The mark belongs to the hero corner, not to the editorial text. */
+.agc-hero-grid { position:relative; }
+.agc-ersuma-mark { position:absolute; inset-block-start:0; inset-inline-end:0; display:block; width:clamp(8.9rem,12.5vw,11rem); height:auto; }
+.agc-hero-figure { margin-top:clamp(2.5rem,3.8vw,3.2rem); }
+@media (min-width:681px) {
+  .agc-home-hero .agc-hero-grid {
+    width:min(100% - 2rem,70rem);
+    grid-template-columns:minmax(0, .82fr) minmax(0, 1.18fr);
+  }
+}
