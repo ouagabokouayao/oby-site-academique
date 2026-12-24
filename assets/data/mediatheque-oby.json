@@ -1234,6 +1234,16 @@
         "fichier": "assets/img/media/events/innovactions-gardanne-2024/oby_innovactions_gardanne_2024_02.webp",
         "alt": "Participants réunis en équipe pendant les trois jours d’INNOV’ACTIONS.",
         "legende": "Travail en équipe pendant INNOV’ACTIONS, Gardanne, février 2024."
+      },
+      {
+        "fichier": "assets/img/media/events/innovactions-gardanne-2024/oby_innovactions_gardanne_2024_03.webp",
+        "alt": "Photo de groupe devant la signalétique de Mines Saint-Étienne.",
+        "legende": "Photo de groupe pendant INNOV’ACTIONS, campus Provence de Mines Saint-Étienne, Gardanne, février 2024."
+      },
+      {
+        "fichier": "assets/img/media/events/innovactions-gardanne-2024/oby_innovactions_gardanne_2024_04.webp",
+        "alt": "OUAGA Bokoua Yao devant les panneaux de Mines Saint-Étienne.",
+        "legende": "À Mines Saint-Étienne, pendant INNOV’ACTIONS à Gardanne, février 2024."
       }
     ]
   },
@@ -1295,6 +1305,24 @@
         "legende": "Photographie complémentaire — Doctoriales du Sud."
       }
     ]
+  },
+  {
+    "id": "rentree-ed353-pepite-2024",
+    "titre": "Présentation de Pépite Provence à la rentrée de l’École doctorale 353",
+    "annee": "2024",
+    "date_canonique": "20 novembre 2024",
+    "lieu": "Polytech Marseille, Château-Gombert",
+    "categorie": "evenement-academique",
+    "typeMedia": "photographie-evenement",
+    "evenementLie": "Présentation de Pépite Provence à la rentrée de l’École doctorale 353",
+    "pageLiee": "participation.html?id=rentree-ed353-pepite-2024",
+    "fichier": "assets/img/media/events/rentree-ed353-pepite-2024/oby_rentree_ed353_pepite_2024_01.webp",
+    "statut": "public-valide",
+    "description": "Lors de la rentrée de l’École doctorale 353, j’ai représenté Pépite Provence pour présenter son dispositif d’accompagnement entrepreneurial aux doctorants.",
+    "axe_associe": "Entrepreneuriat et valorisation de la recherche",
+    "alt": "OUAGA Bokoua Yao et trois personnes réunies dans une salle de Polytech Marseille.",
+    "legende": "Rentrée de l’École doctorale 353, campus de Château-Gombert, Marseille, 20 novembre 2024.",
+    "galerie": []
   },
   {
     "id": "pass-entreprendre-cciamp-2025",

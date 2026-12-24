@@ -2481,6 +2481,20 @@
         "legende": "Travail en équipe pendant INNOV’ACTIONS, Gardanne, février 2024.",
         "largeur": 1400,
         "hauteur": 934
+      },
+      {
+        "fichier": "assets/img/media/events/innovactions-gardanne-2024/oby_innovactions_gardanne_2024_03.webp",
+        "alt": "Photo de groupe devant la signalétique de Mines Saint-Étienne.",
+        "legende": "Photo de groupe pendant INNOV’ACTIONS, campus Provence de Mines Saint-Étienne, Gardanne, février 2024.",
+        "largeur": 1400,
+        "hauteur": 1050
+      },
+      {
+        "fichier": "assets/img/media/events/innovactions-gardanne-2024/oby_innovactions_gardanne_2024_04.webp",
+        "alt": "OUAGA Bokoua Yao devant les panneaux de Mines Saint-Étienne.",
+        "legende": "À Mines Saint-Étienne, pendant INNOV’ACTIONS à Gardanne, février 2024.",
+        "largeur": 1050,
+        "hauteur": 1400
       }
     ],
     "mediatheque": "mediatheque.html#innovactions-gardanne-2024",
@@ -2769,6 +2783,47 @@
       }
     ],
     "mediatheque": "mediatheque.html#doctoriales-sud-pepite-2024"
+  },
+  {
+    "id": "rentree-ed353-pepite-2024",
+    "titre": "Présentation de Pépite Provence à la rentrée de l’École doctorale 353",
+    "tagline": "Ambassadeur Pépite Provence",
+    "meta": "Ambassadeur Pépite Provence · Polytech Marseille, Château-Gombert · 20 novembre 2024",
+    "ligne": "Lors de la rentrée de l’École doctorale 353, j’ai représenté Pépite Provence pour présenter son dispositif d’accompagnement entrepreneurial aux doctorants.",
+    "famille": "Innovation",
+    "resume": "Lors de la rentrée de l’École doctorale 353, j’ai représenté Pépite Provence pour présenter son dispositif d’accompagnement entrepreneurial aux doctorants.",
+    "contexte": [
+      "La rencontre du 20 novembre 2024 s’est tenue sur le site de Polytech Marseille à Château-Gombert, dans le cadre de la rentrée de l’École doctorale 353, consacrée aux sciences pour l’ingénieur.",
+      "Mon intervention s’inscrivait dans ma mission d’ambassadeur Pépite Provence. Elle portait sur les possibilités d’accompagnement qui s’offrent aux doctorants désireux de structurer un projet entrepreneurial."
+    ],
+    "themes": "entrepreneuriat · valorisation de la recherche · accompagnement · représentation",
+    "sources": [
+      {
+        "libelle": "École doctorale 353 — Aix-Marseille Université",
+        "url": "https://ecole-doctorale-353.univ-amu.fr/"
+      },
+      {
+        "libelle": "Pépite Provence",
+        "url": "https://pepiteprovence.fr/"
+      }
+    ],
+    "liens": [
+      {
+        "libelle": "Revenir à la section Accompagnement & confiance",
+        "url": "distinctions-bourses.html#accompagnement"
+      }
+    ],
+    "galerie": [
+      {
+        "fichier": "assets/img/media/events/rentree-ed353-pepite-2024/oby_rentree_ed353_pepite_2024_01.webp",
+        "alt": "OUAGA Bokoua Yao et trois personnes réunies dans une salle de Polytech Marseille.",
+        "legende": "Rentrée de l’École doctorale 353, campus de Château-Gombert, Marseille, 20 novembre 2024.",
+        "largeur": 1400,
+        "hauteur": 1050
+      }
+    ],
+    "mediatheque": "mediatheque.html#rentree-ed353-pepite-2024",
+    "date_canonique": "20 novembre 2024"
   },
   {
     "id": "rencontres-entrepreneurs-avocats-2024",
