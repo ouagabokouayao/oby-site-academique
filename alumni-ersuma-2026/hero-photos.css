@@ -35,3 +35,5 @@
   .agc-home-hero h1 { font-size:clamp(2rem,4.1vw,3.55rem); }
   .agc-home-hero .agc-slogan { font-size:clamp(1.35rem,2.75vw,2.05rem); }
 }
+
+.agc-hero-figure.graduation-trio-hero img { object-position:50% 19%; }
