@@ -1307,6 +1307,74 @@
     ]
   },
   {
+    "id": "ambassadeur-pepite-provence-2024",
+    "titre": "Ambassadeur Pépite Provence — rentrées, présentations et stands",
+    "annee": "2024",
+    "lieu": "Rencontres universitaires et entrepreneuriales",
+    "categorie": "evenement-academique",
+    "typeMedia": "photographie-evenement",
+    "evenementLie": "Mission d’ambassadeur Pépite Provence",
+    "pageLiee": "distinctions-bourses.html#accompagnement",
+    "fichier": "assets/img/media/events/ambassadeur-pepite-provence-2024/presentation-pepite-03.webp",
+    "statut": "public-valide",
+    "description": "Plusieurs moments d’une mission d’ambassadeur : présenter l’accompagnement entrepreneurial lors de rentrées universitaires, répondre aux questions en amphithéâtre et échanger avec le public sur les stands.",
+    "axe_associe": "Entrepreneuriat · transmission · représentation",
+    "alt": "Trois personnes au stand Pépite Provence, derrière une table de présentation.",
+    "legende": "Au stand Pépite Provence lors d’un événement, le 16 octobre 2024.",
+    "galerie": [
+      {
+        "fichier": "assets/img/media/events/ambassadeur-pepite-provence-2024/presentation-pepite-04.webp",
+        "alt": "Échange avec un visiteur au stand Pépite Provence.",
+        "legende": "Dialogue avec le public au stand, le 16 octobre 2024."
+      },
+      {
+        "fichier": "assets/img/media/events/ambassadeur-pepite-provence-2024/presentation-pepite-01.webp",
+        "alt": "Intervenants et participants dans un amphithéâtre avant la présentation de Pépite Provence.",
+        "legende": "Présentation du dispositif en amphithéâtre, le 11 octobre 2024."
+      },
+      {
+        "fichier": "assets/img/media/events/ambassadeur-pepite-provence-2024/presentation-pepite-02.webp",
+        "alt": "Intervention dans un amphithéâtre sous une diapositive Pépite Provence.",
+        "legende": "Présentation des possibilités d’accompagnement, le 11 octobre 2024."
+      },
+      {
+        "fichier": "assets/img/media/events/ambassadeur-pepite-provence-2024/presentation-pepite-05.webp",
+        "alt": "Échanges à l’avant d’un amphithéâtre devant une projection Pépite Provence.",
+        "legende": "Présentation de Pépite Provence au public, au cours d’une rencontre universitaire."
+      },
+      {
+        "fichier": "assets/img/media/events/ambassadeur-pepite-provence-2024/presentation-pepite-06.webp",
+        "alt": "Vue depuis les gradins pendant une présentation de Pépite Provence.",
+        "legende": "Autre vue de la présentation, depuis les gradins de l’amphithéâtre."
+      },
+      {
+        "fichier": "assets/img/media/events/ambassadeur-pepite-provence-2024/presentation-pepite-07.webp",
+        "alt": "Diapositive Pépite Provence projetée au-dessus de la tribune d’un amphithéâtre.",
+        "legende": "Présentation du dispositif et des relais d’accompagnement."
+      },
+      {
+        "fichier": "assets/img/media/events/ambassadeur-pepite-provence-2024/presentation-pepite-08.webp",
+        "alt": "Une intervenante devant un écran présentant les partenaires et le dispositif Pépite Provence.",
+        "legende": "Temps de présentation de Pépite Provence en amphithéâtre."
+      },
+      {
+        "fichier": "assets/img/media/events/ambassadeur-pepite-provence-2024/presentation-pepite-09.webp",
+        "alt": "Public réuni dans un grand amphithéâtre lors d’un événement universitaire.",
+        "legende": "Le public réuni lors d’un des événements de présentation."
+      },
+      {
+        "fichier": "assets/img/media/events/ambassadeur-pepite-provence-2024/presentation-pepite-13.webp",
+        "alt": "Intervenants devant une diapositive Pépite Provence dans une salle de cours.",
+        "legende": "Rencontre de présentation de Pépite Provence, le 18 novembre 2024."
+      },
+      {
+        "fichier": "assets/img/media/events/ambassadeur-pepite-provence-2024/presentation-pepite-14.webp",
+        "alt": "Vue depuis le fond de la salle pendant une présentation de Pépite Provence.",
+        "legende": "La rencontre du 18 novembre 2024, vue depuis le fond de la salle."
+      }
+    ]
+  },
+  {
     "id": "rentree-ed353-pepite-2024",
     "titre": "Présentation de Pépite Provence à la rentrée de l’École doctorale 353",
     "annee": "2024",
@@ -1322,7 +1390,13 @@
     "axe_associe": "Entrepreneuriat et valorisation de la recherche",
     "alt": "OUAGA Bokoua Yao et trois personnes réunies dans une salle de Polytech Marseille.",
     "legende": "Rentrée de l’École doctorale 353, campus de Château-Gombert, Marseille, 20 novembre 2024.",
-    "galerie": []
+    "galerie": [
+      {
+        "fichier": "assets/img/media/events/rentree-ed353-pepite-2024/oby_rentree_ed353_pepite_2024_02.webp",
+        "alt": "Participants réunis dans une salle de cours lors de la rentrée à Polytech Marseille.",
+        "legende": "Vue de la salle lors de la rentrée de l’École doctorale 353, le 20 novembre 2024."
+      }
+    ]
   },
   {
     "id": "pass-entreprendre-cciamp-2025",
