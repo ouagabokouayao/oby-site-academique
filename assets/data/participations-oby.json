@@ -3095,7 +3095,12 @@
     ],
     "themes": "trait de côte · érosion côtière · gestion de l’environnement côtier · littoral ivoirien",
     "sources": [],
-    "liens": [],
+    "liens": [
+      {
+        "libelle": "L’expérience d’assistant du coordonnateur du PNGEC",
+        "url": "experiences-professionnelles.html#png-ec"
+      }
+    ],
     "galerie": [
       {
         "fichier": "assets/img/media/events/grand-lahou-trait-cote-2017/oby_grand_lahou_trait_cote_2017_01.webp",
