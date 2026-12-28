@@ -23,7 +23,12 @@
         "url": "https://www.itlos.org/en/main/press-media/itlos-newsletters/newsletter-2019/3/"
       }
     ],
-    "liens": [],
+    "liens": [
+      {
+        "libelle": "Voir le stage au Tribunal international du droit de la mer dans les expériences professionnelles",
+        "url": "experiences-professionnelles.html#tidm"
+      }
+    ],
     "galerie": [
       {
         "fichier": "assets/img/media/events/tidm-hambourg-2019/oby_tidm_hambourg_2019_01.webp",
@@ -750,7 +755,12 @@
     ],
     "themes": "droit international de la mer · Action de l’État en Mer · gouvernance maritime · sécurité maritime · Golfe de Guinée",
     "sources": [],
-    "liens": [],
+    "liens": [
+      {
+        "libelle": "Voir le stage à l’Action de l’État en mer dans les expériences professionnelles",
+        "url": "experiences-professionnelles.html#action-etat-en-mer"
+      }
+    ],
     "galerie": [
       {
         "fichier": "assets/img/media/events/aem-cote-ivoire-2020/oby_aem_cote_ivoire_2020_01.webp",
@@ -3464,6 +3474,10 @@
     "themes": "droit international des affaires · pratique professionnelle · encadrement",
     "sources": [],
     "liens": [
+      {
+        "libelle": "Voir le stage en cabinet d’avocat dans les expériences professionnelles",
+        "url": "experiences-professionnelles.html#cabinet-avocat"
+      },
       {
         "libelle": "Voir la fiche professionnelle complète",
         "url": "expertise-missions-contributions.html#stage-cabinet-avocat-2023"
