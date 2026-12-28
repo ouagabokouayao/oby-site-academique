@@ -4395,6 +4395,20 @@
         "legende": "Écran d’ouverture de la 5ᵉ cérémonie de remise des diplômes des étudiants-entrepreneurs, Marseille, 9 décembre 2026.",
         "largeur": 1400,
         "hauteur": 1050
+      },
+      {
+        "fichier": "assets/img/media/events/ceremonie-d2e-pepite-provence-2026/oby_ceremonie_d2e_pepite_provence_2026_04.webp",
+        "alt": "Les diplômés et les intervenants sur scène, avec un intervenant au micro.",
+        "legende": "Les diplômés et les intervenants réunis sur scène, Marseille, 9 décembre 2026. Crédit : MAWA Photographie.",
+        "largeur": 1800,
+        "hauteur": 1200
+      },
+      {
+        "fichier": "assets/img/media/events/ceremonie-d2e-pepite-provence-2026/oby_ceremonie_d2e_pepite_provence_2026_05.webp",
+        "alt": "Photo de groupe des diplômés devant l’écran de la 5ᵉ cérémonie Pépite Provence.",
+        "legende": "Photo de groupe de la promotion D2E 2026, Marseille, 9 décembre 2026. Crédit : MAWA Photographie.",
+        "largeur": 1800,
+        "hauteur": 1200
       }
     ],
     "mediatheque": "mediatheque.html#ceremonie-d2e-pepite-provence-2026",
