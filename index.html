@@ -75,6 +75,7 @@
 }
 </script>
   <script defer src="assets/js/audience-oby.js?v=oby-audience-v1"></script>
+  <link rel="stylesheet" href="assets/css/oby-accueil-missions-20261228.css">
 </head>
 <body data-page="accueil">
   <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -143,28 +144,35 @@
     </div>
   </header>
   <main id="contenu" tabindex="-1">
-    <section class="hero">
+    <section class="hero hero-ecran">
       <div class="section-inner hero-inner">
         <div class="hero-copy">
+          <div class="hero-ecran-identite">
           <div class="hero-kicker">Site personnel professionnel, académique et intellectuel</div>
-          <h1>OUAGA<br>Bokoua<br>Yao</h1>
+          <h1>OUAGA<br>Bokoua Yao</h1>
           <p class="hero-position">Juriste · Géographe du littoral · Chercheur interdisciplinaire</p>
-          <p class="hero-subposition"><strong>Fondateur et président</strong><span>BlueWave Solutions SASU</span></p>
-          <p class="hero-promise">Juriste et chercheur interdisciplinaire, je relie le droit, la mer, les institutions et les territoires pour éclairer des enjeux complexes, transmettre et contribuer à des projets exigeants.</p>
+          <p class="hero-mediation">Certifié en médiation OHADA</p>
+          <p class="hero-subposition">Président-fondateur de BlueWave Solutions SASU</p>
+          </div>
+          <div class="hero-ecran-suite">
+          <p class="hero-promise">J’étudie la façon dont le droit, les institutions et les usages façonnent la mer et les littoraux. Je partage ici mes travaux, mes expériences de terrain et mes interventions.</p>
           <p class="hero-agc"><a href="alumni-ersuma-2026/">AGC Alumni ERSUMA <span aria-hidden="true">→</span></a><time datetime="2026-12-28">28 décembre 2026</time></p>
           <div class="hero-signature">Chercher · Comprendre · Agir · Impacter</div>
           <div class="actions">
-            <a class="button primary" href="contact.html">Parler d’un projet</a>
-            <a class="button secondary" href="profil.html">Découvrir mon parcours</a>
-            <a class="text-link hero-text-link" href="travaux-publications.html">Voir mes travaux</a>
+            <a class="button primary" href="travaux-publications.html">Lire mes travaux</a>
+            <a class="button secondary" href="interventions.html">Voir mes interventions</a>
+            <a class="text-link hero-text-link" href="contact.html">Me proposer une collaboration</a>
+            <a class="text-link hero-text-link" href="profil.html">Découvrir mon parcours</a>
+          </div>
           </div>
         </div>
         <aside class="hero-panel hero-portrait-panel">
-          <figure class="official-portrait shared-site-portrait">
-            <img src="assets/img/portrait/bokoua-yao-ouaga.webp" alt="Portrait de Bokoua Yao OUAGA" width="880" height="1100" loading="eager" fetchpriority="high">
+          <figure class="official-portrait shared-site-portrait portrait-tidm">
+            <img src="assets/img/media/events/tidm-hambourg-2019/oby_tidm_hambourg_2019_05.webp" alt="Portrait au Tribunal international du droit de la mer, Hambourg, 2019." loading="eager" fetchpriority="high">
           </figure>
           <div class="hero-panel-copy hero-portrait-caption">
-            <h2>Au croisement des disciplines</h2>
+            <h2>Au Tribunal international du droit de la mer</h2>
+            <p class="hero-portrait-lieu">Hambourg · 2019</p>
             <p>Droit · Géographie · Littoral · Environnement · Aménagement · Développement · Gouvernance · Médiation · Innovation.</p>
           </div>
         </aside>
@@ -269,6 +277,15 @@
     </div>
     <div class="footer-bottom"><div class="section-inner footer-bottom-inner"><span>© 2026 OUAGA Bokoua Yao — Site personnel professionnel, académique et intellectuel.</span><span class="footer-legal"><a href="contact.html">Contact</a><a href="mentions-legales.html">Mentions légales</a><a href="mailto:bokouaromeo225@gmail.com">Email public</a></span></div></div>
   </footer>
+  <script>
+    (() => {
+      const header = document.querySelector(".site-header");
+      if (!header || !("ResizeObserver" in window)) return;
+      const sync = () => document.documentElement.style.setProperty("--oby-header-hauteur", header.offsetHeight + "px");
+      sync();
+      new ResizeObserver(sync).observe(header);
+    })();
+  </script>
   <script src="assets/js/main.js?v=oby-v3-11"></script>
 </body>
 </html>
