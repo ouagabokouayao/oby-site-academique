@@ -17,8 +17,8 @@ body[data-page="accueil"] .hero-ecran .hero-inner{
 .hero-ecran .hero-copy .actions .button{min-height:44px;padding:.56rem .9rem}
 .hero-ecran .hero-copy .actions .text-link{min-height:44px;display:inline-flex;align-items:center}
 .hero-ecran .hero-panel.hero-portrait-panel{width:min(100%,410px,56svh)}
-.hero-ecran .hero-panel .official-portrait.portrait-tidm{aspect-ratio:4/5}
-.hero-ecran .hero-panel .official-portrait.portrait-tidm img{object-fit:cover;object-position:center 36%;filter:brightness(1.08)}
+.hero-ecran .hero-panel .official-portrait.portrait-usages-mer{aspect-ratio:292/334}
+.hero-ecran .hero-panel .official-portrait.portrait-usages-mer img{object-fit:contain;object-position:center}
 .hero-ecran .hero-portrait-caption{padding:.65rem 0 0}
 .hero-ecran .hero-portrait-caption h2{margin:0 0 .22rem;font-size:clamp(.95rem,1.55vw,1.32rem)}
 .hero-ecran .hero-portrait-caption p{margin:0;font-size:.8rem;line-height:1.34}
@@ -39,7 +39,7 @@ body[data-page="accueil"] .hero-ecran .hero-inner{
  .hero-ecran .hero-kicker{font-size:.62rem;letter-spacing:.065em;gap:.3rem}
  .hero-ecran .hero-kicker::before{width:12px;flex-shrink:0}
  .hero-ecran h1{font-size:clamp(1.65rem,6.6vw,2.65rem);line-height:1;margin:.25rem 0 .36rem}
- .hero-ecran .hero-position{font-size:.87rem;line-height:1.28;padding-top:.42rem}
+ .hero-ecran .hero-position{font-size:.87rem;line-height:1.28;padding-top:.42rem;width:auto;max-width:100%}
  .hero-ecran .hero-position::before{width:35px}
  .hero-ecran .hero-mediation{font-size:.77rem;line-height:1.24;margin:.32rem 0}
  .hero-ecran .hero-copy .hero-subposition{font-size:.75rem;line-height:1.22;margin:0;padding:.3rem .44rem}
