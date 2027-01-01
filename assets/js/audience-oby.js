@@ -1,9 +1,7 @@
 (() => {
   'use strict';
   const site = 'https://www.ouagabokouayao.com';
-  const endpoint = 'https://ouagabokouayao.matomo.cloud/';
   const key = 'oby:opposition-mesure-audience:v1';
-  const cutoff = Date.parse('2027-01-13T00:00:00+01:00');
   if (location.origin !== site || window.top !== window.self) return;
 
   const signals = () => navigator.globalPrivacyControl === true ||
@@ -22,10 +20,7 @@
       const opposition = getOpposition();
       control.checked = opposition === true;
       control.disabled = opposition === null;
-      if (Date.now() >= cutoff) {
-        control.disabled = true;
-        status.textContent = 'La période de mesure est terminée.';
-      } else if (opposition === null) {
+      if (opposition === null) {
         status.textContent = 'Le stockage local est indisponible : la mesure reste désactivée.';
       } else if (signals()) {
         status.textContent = 'La mesure reste désactivée selon le signal de confidentialité de votre navigateur.';
@@ -47,7 +42,7 @@
     return; // Aucune mesure sur la page qui permet de s’y opposer.
   }
 
-  if (Date.now() >= cutoff || signals() || getOpposition() !== false) return;
+  if (signals() || getOpposition() !== false) return;
   const canonical = document.querySelector('link[rel="canonical"]');
   if (!canonical) return;
   const uri = new URL(canonical.href);
@@ -58,18 +53,11 @@
       ['/404.html', '/mentions-legales.html'].includes(uri.pathname) ||
       ![uri.pathname, localAlias].includes(location.pathname)) return;
 
-  // Tracking HTTP API: one aggregate page-view request, without loading third-party JS.
-  const request = new URL('matomo.php', endpoint);
-  request.search = new URLSearchParams({
-    idsite: '1',
-    rec: '1',
-    apiv: '1',
-    url: site + uri.pathname,
-    action_name: uri.pathname,
-    send_image: '0',
-  });
-  fetch(request, {
-    method: 'GET', mode: 'no-cors', credentials: 'omit', cache: 'no-store',
-    referrerPolicy: 'no-referrer',
-  }).catch(() => {}); // A blocked measurement cannot affect the page.
+  const script = document.createElement('script');
+  script.type = 'module';
+  script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+  script.referrerPolicy = 'no-referrer';
+  const publicSiteId = '2ff94b84956b4449af4fd7d90951c473'; // Public Cloudflare Web Analytics site identifier.
+  script.dataset.cfBeacon = JSON.stringify({token: publicSiteId, spa: false});
+  document.head.appendChild(script);
 })();

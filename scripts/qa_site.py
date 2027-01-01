@@ -305,7 +305,7 @@ def main():
                     add(errors, "AGC_ARCHIVE", page, "La transition doit seulement orienter vers la médiathèque, sans visuel ni mesure.")
             elif not attendus.issubset(set(parser.links)):
                 add(errors, "AGC_LINKS", page, "Les quatre autres pages AGC doivent être accessibles.")
-            if page.name in agc_names and '<script defer src="../assets/js/audience-oby.js?v=oby-audience-v1"></script>' not in text:
+            if page.name in agc_names and '<script defer src="../assets/js/audience-oby.js?v=oby-audience-cf1"></script>' not in text:
                 add(errors, "AGC_AUDIENCE", page, "Balise de mesure locale manquante.")
         if len(parser.skip_links) != 1:
             add(errors, "SKIP_LINK_COUNT", page, f"Expected 1 skip link, found {len(parser.skip_links)}")

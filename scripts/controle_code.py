@@ -8,8 +8,8 @@
 - CSS : accolades équilibrées et propriétés personnalisées (`var(--…)`)
   toutes définies.
 - JavaScript : syntaxe vérifiée par `node --check` quand Node est présent.
-- Politique de sécurité : aucune source externe hors exception Matomo exacte
-  en connect-src sur les pages mesurées, aucun style ou script en ligne bloqué.
+- Politique de sécurité : aucune source externe hors exceptions Cloudflare exactes
+  en script-src et connect-src sur les pages mesurées, aucun style ou script en ligne bloqué.
 """
 
 import argparse
@@ -41,8 +41,8 @@ CSP = (
 )
 
 
-CSP_MATOMO = CSP.replace("connect-src 'self';", "connect-src 'self' https://ouagabokouayao.matomo.cloud;")
-BALISE_AUDIENCE = '<script defer src="assets/js/audience-oby.js?v=oby-audience-v1"></script>'
+CSP_CF = CSP.replace("connect-src 'self';", "connect-src 'self' https://cloudflareinsights.com;").replace("script-src 'self';", "script-src 'self' https://static.cloudflareinsights.com;")
+BALISE_AUDIENCE = '<script defer src="assets/js/audience-oby.js?v=oby-audience-cf1"></script>'
 
 
 def fichiers_suivis(racine):
@@ -99,11 +99,11 @@ def controler_csp(racine, erreurs):
     for page in sorted(racine.glob("*.html")) + pages_agc:
         texte = page.read_text(encoding="utf-8")
         politiques = re.findall(r'<meta http-equiv="Content-Security-Policy" content="([^"]*)"', texte)
-        # Les mentions permettent de s’opposer sans contacter Matomo ;
+        # Les mentions permettent de s’opposer sans contacter Cloudflare ;
         # la page 404 ne doit ni charger la mesure ni ouvrir de connexion.
         balise = BALISE_AUDIENCE if page not in pages_agc else BALISE_AUDIENCE.replace('src="assets/', 'src="../assets/')
         inclut_mesure = page.name not in {'404.html', 'mentions-legales.html'} and texte.count(balise) == 1
-        attendue = CSP_MATOMO if inclut_mesure else CSP
+        attendue = CSP_CF if inclut_mesure else CSP
         if politiques != [attendue]:
             erreurs.append(("CSP_ABSENTE_OU_DIFFERENTE", page.name, f"{len(politiques)} politique(s)"))
         if page.name == '404.html' and BALISE_AUDIENCE in texte:
