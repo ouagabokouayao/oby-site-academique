@@ -10,20 +10,25 @@
   <meta name="author" content="OUAGA Bokoua Yao">
   <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
   <link rel="canonical" href="https://www.ouagabokouayao.com/">
+  <link rel="alternate" hreflang="fr" href="https://www.ouagabokouayao.com/">
+  <link rel="alternate" hreflang="en" href="https://www.ouagabokouayao.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://www.ouagabokouayao.com/">
   <meta property="og:title" content="OUAGA Bokoua Yao">
   <meta property="og:description" content="OUAGA Bokoua Yao, juriste, géographe du littoral et chercheur interdisciplinaire : droit de la mer (CNUDM), gouvernance maritime, GIZC, médiation et modes amiables, droit international des affaires, innovation et prospective entre Afrique, Méditerranée et Golfe de Guinée.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://www.ouagabokouayao.com/assets/img/social/oby-og-image.png">
+  <meta property="og:image" content="https://www.ouagabokouayao.com/assets/img/social/oby-og-accueil.png">
   <meta property="og:url" content="https://www.ouagabokouayao.com/">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_GB">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="OUAGA Bokoua Yao">
   <meta name="twitter:description" content="OUAGA Bokoua Yao, juriste, géographe du littoral et chercheur interdisciplinaire : droit de la mer (CNUDM), gouvernance maritime, GIZC, médiation et modes amiables, droit international des affaires, innovation et prospective entre Afrique, Méditerranée et Golfe de Guinée.">
-  <meta name="twitter:image" content="https://www.ouagabokouayao.com/assets/img/social/oby-og-image.png">
+  <meta name="twitter:image" content="https://www.ouagabokouayao.com/assets/img/social/oby-og-accueil.png">
   <link rel="icon" href="assets/img/identity/oby-favicon-officiel-32.png" sizes="32x32" type="image/png">
   <link rel="icon" href="assets/img/identity/oby-favicon-officiel-192.png" sizes="192x192" type="image/png">
   <link rel="icon" href="assets/img/identity/oby-favicon-officiel-512.png" sizes="512x512" type="image/png">
   <link rel="apple-touch-icon" href="assets/img/identity/oby-favicon-officiel-192.png">
-  <link rel="stylesheet" href="assets/css/style.css?v=oby-v3-12">
+  <link rel="stylesheet" href="assets/css/style.min.css?v=oby-v4-1">
   <link rel="stylesheet" href="assets/css/portrait-commun.css?v=oby-portrait-v4">
   <link rel="stylesheet" href="assets/css/role-president.css?v=oby-role-v1">
   <link rel="stylesheet" href="assets/css/accueil-agc.css?v=oby-agc-v1">
@@ -75,7 +80,7 @@
 }
 </script>
   <script defer src="assets/js/audience-oby.js?v=oby-audience-cf1"></script>
-  <link rel="stylesheet" href="assets/css/oby-accueil-missions-20261228.css?v=hero-20261230b">
+  <link rel="stylesheet" href="assets/css/oby-accueil-missions-20261228.css?v=hero-20261231">
 </head>
 <body data-page="accueil">
   <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -83,7 +88,7 @@
     <div class="header-inner">
       <a class="brand brand-official" href="index.html" aria-label="OBY — OUAGA Bokoua Yao — Accueil">
         <picture>
-          <source srcset="assets/img/identity/oby-monogramme-officiel-mobile.webp" media="(max-width: 640px)" width="256" height="256">
+          <source srcset="assets/img/identity/oby-monogramme-officiel-132.webp" media="(max-width: 640px)" width="132" height="132">
           <img src="assets/img/identity/oby-logo-officiel-header.webp" alt="OBY — OUAGA Bokoua Yao" width="585" height="227">
         </picture>
       </a>
@@ -101,7 +106,7 @@
               <li><a href="experiences-professionnelles.html">Expériences professionnelles</a></li>
               <li><a href="interventions.html">Participations &amp; événements</a></li>
               <li><a href="distinctions-bourses.html">Bourses, distinctions &amp; accompagnements</a></li>
-              <li><a href="ecosysteme.html">Réseaux, engagements &amp; initiatives</a></li>
+              <li><a href="ecosysteme.html">Réseaux &amp; engagements</a></li>
             </ul>
           </li>
           <li class="nav-item nav-group">
@@ -140,6 +145,7 @@
           </li>
           <li class="nav-item"><a class="nav-link nav-cta" href="contact.html">Contact</a></li>
         </ul>
+        <div class="nav-langues" role="group" aria-label="Langue du site"><span class="langue-active" aria-current="true" lang="fr"><span aria-hidden="true">FR</span><span class="visually-hidden">Français</span></span><span class="langue-filet" aria-hidden="true">|</span><a href="en/index.html" lang="en" hreflang="en" data-langue-lien><span aria-hidden="true">EN</span><span class="visually-hidden">English</span></a></div>
       </nav>
     </div>
   </header>
@@ -160,13 +166,17 @@
             <a class="text-link hero-text-link" href="contact.html">Me proposer une collaboration</a>
             <a class="text-link hero-text-link" href="profil.html">Découvrir mon parcours</a>
           </div>
-          <a class="hero-agc-card" href="alumni-ersuma-2026/">
-            <strong>ASSEMBLÉE GÉNÉRALE CONSTITUTIVE DES ALUMNI DE L’ERSUMA <span aria-hidden="true">→</span></strong>
-            <span>Candidat au poste de responsable des relations internationales (RI)</span>
-          </a>
+          <!-- Annonce temporaire : voir « Annonces de l'accueil » dans README.md. -->
+          <div class="hero-annonce" data-annonce="agc-alumni-ersuma-2026" data-annonce-fin="">
+            <a class="hero-agc-card" href="alumni-ersuma-2026/">
+              <strong>ASSEMBLÉE GÉNÉRALE CONSTITUTIVE DES ALUMNI DE L’ERSUMA&nbsp;<span aria-hidden="true">→</span></strong>
+              <span>Candidat au poste de responsable des relations internationales (RI)</span>
+            </a>
+            <button class="hero-annonce-fermer" type="button" data-annonce-fermer aria-label="Masquer cette annonce" hidden><span aria-hidden="true">×</span></button>
+          </div>
           </div>
         </div>
-        <aside class="hero-panel hero-portrait-panel">
+        <div class="hero-panel hero-portrait-panel">
           <figure class="official-portrait shared-site-portrait portrait-usages-mer">
             <img src="assets/img/portrait/oby_portrait_accueil_usages_mer.webp" alt="Portrait de Bokoua Yao (Joseph) OUAGA lors d’un événement sur les usages de la mer." width="292" height="334" loading="eager" fetchpriority="high">
           </figure>
@@ -174,7 +184,161 @@
             <h2>Président-fondateur de BlueWave Solutions SASU</h2>
             <p class="hero-bureau">Bureau d’études, de conseil et de recherche appliquée, spécialisé dans la mer et le littoral.</p>
           </div>
-        </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section carte-parcours" id="carte-parcours" aria-labelledby="titre-carte">
+      <div class="section-inner">
+        <div class="carte-entete">
+          <h2 class="section-title" id="titre-carte">Sept lieux pour entrer dans mon parcours</h2>
+          <p class="lead">Explorez mon parcours en sélectionnant un lieu. Chaque étape révèle une question, une expérience et les ressources qui la documentent.</p>
+        </div>
+        <div class="carte-vues" id="carte-vues" data-carte>
+          <div class="carte-vue" data-vue="afrique">
+            <img src="assets/img/carte/afrique.svg" alt="Dessin simplifié de la côte ouest-africaine, de la Côte d’Ivoire au Togo." width="1000" height="750" loading="lazy">
+            <span class="carte-legende-nom nom-ci" aria-hidden="true">Côte d’Ivoire</span>
+            <span class="carte-legende-nom nom-gh" aria-hidden="true">Ghana</span>
+            <span class="carte-legende-nom nom-bandama" aria-hidden="true">Bandama</span>
+            <button class="carte-lieu vers-h" type="button" data-lieu="lome" hidden><span class="carte-point est-participation" aria-hidden="true"></span><span class="carte-nom">Lomé <small>2016</small></span></button>
+            <button class="carte-lieu vers-b" type="button" data-lieu="grand-lahou" hidden><span class="carte-point est-terrain" aria-hidden="true"></span><span class="carte-nom">Grand-Lahou <small>2017</small></span></button>
+            <button class="carte-lieu vers-h" type="button" data-lieu="abidjan" hidden><span class="carte-point est-participation" aria-hidden="true"></span><span class="carte-nom">Abidjan <small>2017</small></span></button>
+            <button class="carte-lieu vers-z" type="button" data-lieu="golfe-de-guinee" hidden><span class="carte-point est-recherche" aria-hidden="true"></span><span class="carte-nom">Golfe de Guinée <small>zone étudiée</small></span></button>
+          </div>
+          <div class="carte-vue" data-vue="europe">
+            <img src="assets/img/carte/europe.svg" alt="Dessin simplifié de l’Europe, de la mer du Nord à la Méditerranée." width="1000" height="750" loading="lazy">
+            <span class="carte-legende-nom nom-fr" aria-hidden="true">France</span>
+            <span class="carte-legende-nom nom-de" aria-hidden="true">Allemagne</span>
+            <span class="carte-legende-nom nom-med" aria-hidden="true">Méditerranée</span>
+            <span class="carte-legende-nom nom-nord" aria-hidden="true">Mer du Nord</span>
+            <button class="carte-lieu vers-d" type="button" data-lieu="hambourg" hidden><span class="carte-point est-stage" aria-hidden="true"></span><span class="carte-nom">Hambourg <small>2019</small></span></button>
+            <button class="carte-lieu vers-g" type="button" data-lieu="la-haye" hidden><span class="carte-point est-participation" aria-hidden="true"></span><span class="carte-nom">La Haye <small>2019</small></span></button>
+            <button class="carte-lieu vers-g" type="button" data-lieu="estaque" hidden><span class="carte-point est-terrain" aria-hidden="true"></span><span class="carte-nom">L’Estaque <small>2023</small></span></button>
+            <button class="carte-lieu vers-d" type="button" data-lieu="monaco" hidden><span class="carte-point est-participation" aria-hidden="true"></span><span class="carte-nom">Monaco <small>2025</small></span></button>
+          </div>
+          <svg class="carte-fil" aria-hidden="true" focusable="false"></svg>
+        </div>
+        <ul class="carte-cles" aria-label="Lecture de la carte">
+          <li><span class="carte-point est-terrain" aria-hidden="true"></span>Terrain observé</li>
+          <li><span class="carte-point est-stage" aria-hidden="true"></span>Stage</li>
+          <li><span class="carte-point est-participation" aria-hidden="true"></span>Participation</li>
+          <li><span class="carte-point est-recherche" aria-hidden="true"></span>Travail de recherche : zone étudiée</li>
+          <li><span class="carte-trait" aria-hidden="true"></span>Ordre des dates</li>
+        </ul>
+        <div class="escales" data-escales>
+          <button type="button" class="escales-lister" data-lister aria-expanded="false">Lire les questions en liste</button>
+          <div class="escales-barre" hidden>
+            <button type="button" class="escales-toutes" data-toutes>Toutes les questions</button>
+            <span class="escales-pas"><button type="button" data-pas="-1"><span aria-hidden="true">←</span> <span data-pas-nom></span></button><button type="button" data-pas="1"><span data-pas-nom></span> <span aria-hidden="true">→</span></button></span>
+          </div>
+          <article class="escale" id="lieu-lome" data-lieu="lome" data-nom="Lomé" tabindex="-1">
+            <p class="escale-repere"><span class="carte-point est-participation" aria-hidden="true"></span><strong>Participation</strong> <span>Lomé, Togo · octobre 2016</span></p>
+            <h3 class="escale-question"><button type="button" data-ouvrir="lome">Comment les États africains peuvent-ils mieux protéger leurs espaces maritimes&nbsp;?</button></h3>
+            <div class="escale-suite">
+              <p class="escale-titre">Sommet de Lomé sur la sécurité et la sûreté maritimes en Afrique</p>
+              <p>J’ai participé aux événements parallèles du sommet extraordinaire de l’Union africaine, qui a abouti à l’adoption de la Charte de Lomé.</p>
+              <p class="escale-precision">Participation sans fonction de délégation ni de négociation.</p>
+              <p class="escale-liens">
+              <a class="button primary" href="participation.html?id=sommet-lome-securite-maritime-2016">Ouvrir la fiche</a>
+              <a class="text-link" href="mediatheque.html#sommet-lome-securite-maritime-2016">Voir l’album</a>
+              </p>
+            </div>
+          </article>
+          <article class="escale" id="lieu-grand-lahou" data-lieu="grand-lahou" data-nom="Grand-Lahou" tabindex="-1">
+            <p class="escale-repere"><span class="carte-point est-terrain" aria-hidden="true"></span><strong>Terrain</strong> <span>Grand-Lahou, Côte d’Ivoire · 8 avril 2017</span></p>
+            <h3 class="escale-question"><button type="button" data-ouvrir="grand-lahou">Quand le rivage recule, que devient la ville historique&nbsp;?</button></h3>
+            <div class="escale-suite">
+              <p class="escale-titre">Sortie de terrain — dynamique du trait de côte à Grand-Lahou</p>
+              <p>J’y ai observé une érosion active, à l’embouchure du Bandama, et ses conséquences sur l’occupation humaine.</p>
+              <p class="escale-precision">Lors de cette sortie, j’ai accompagné le coordonnateur du PNGEC en qualité d’assistant.</p>
+              <p class="escale-liens">
+              <a class="button primary" href="participation.html?id=grand-lahou-trait-cote-2017">Ouvrir la fiche</a>
+              <a class="text-link" href="mediatheque.html#grand-lahou-trait-cote-2017">Voir l’album</a>
+              </p>
+            </div>
+          </article>
+          <article class="escale" id="lieu-abidjan" data-lieu="abidjan" data-nom="Abidjan" tabindex="-1">
+            <p class="escale-repere"><span class="carte-point est-participation" aria-hidden="true"></span><strong>Participation</strong> <span>Abidjan, Côte d’Ivoire · 21–23 juin 2017</span></p>
+            <h3 class="escale-question"><button type="button" data-ouvrir="abidjan">Pêcher, transporter, protéger&nbsp;: qui arbitre en mer&nbsp;?</button></h3>
+            <div class="escale-suite">
+              <p class="escale-titre">Dialogue des politiques&nbsp;: gouvernance des ressources et des activités maritimes pour le développement durable en Afrique</p>
+              <p>J’ai suivi trois jours de travaux organisés par la Commission économique pour l’Afrique, entre droit de la mer et politiques publiques.</p>
+              <p class="escale-precision">Participation aux trois journées.</p>
+              <p class="escale-liens">
+              <a class="button primary" href="participation.html?id=dialogue-politiques-abidjan-2017">Ouvrir la fiche</a>
+              <a class="text-link" href="mediatheque.html#dialogue-politiques-abidjan-2017">Voir l’album</a>
+              </p>
+            </div>
+          </article>
+          <article class="escale" id="lieu-hambourg" data-lieu="hambourg" data-nom="Hambourg" tabindex="-1">
+            <p class="escale-repere"><span class="carte-point est-stage" aria-hidden="true"></span><strong>Stage</strong> <span>Hambourg, Allemagne · avril–juin 2019</span></p>
+            <h3 class="escale-question"><button type="button" data-ouvrir="hambourg">En mer, que peut décider un juge dans l’urgence&nbsp;?</button></h3>
+            <div class="escale-suite">
+              <p class="escale-titre">Stage au Tribunal international du droit de la mer</p>
+              <p>Trois mois en appui au Service juridique&nbsp;: recherches de fond, suivi de deux affaires de mesures conservatoires et présence aux audiences.</p>
+              <p class="escale-precision">Stage effectué avec une bourse.</p>
+              <p class="escale-liens">
+              <a class="button primary" href="participation.html?id=tidm-hambourg-2019">Ouvrir la fiche</a>
+              <a class="text-link" href="mediatheque.html#tidm-hambourg-2019">Voir l’album</a>
+              </p>
+            </div>
+          </article>
+          <article class="escale" id="lieu-la-haye" data-lieu="la-haye" data-nom="La Haye" tabindex="-1">
+            <p class="escale-repere"><span class="carte-point est-participation" aria-hidden="true"></span><strong>Participation</strong> <span>La Haye, Pays-Bas · juin 2019</span></p>
+            <h3 class="escale-question"><button type="button" data-ouvrir="la-haye">Comment deux États défendent-ils leur position devant la Cour internationale de Justice&nbsp;?</button></h3>
+            <div class="escale-suite">
+              <p class="escale-titre">Audiences à la Cour internationale de Justice — Ukraine c. Fédération de Russie</p>
+              <p>J’ai assisté aux audiences publiques, pendant la période de mon stage à Hambourg, et comparé la conduite de deux juridictions internationales.</p>
+              <p class="escale-precision">Présence dans le public&nbsp;: ni fonction, ni affiliation à la Cour.</p>
+              <p class="escale-liens">
+              <a class="button primary" href="participation.html?id=cij-audiences-ukraine-russie-2019">Ouvrir la fiche</a>
+              <a class="text-link" href="mediatheque.html#cij-audiences-ukraine-russie-2019">Voir l’album</a>
+              </p>
+            </div>
+          </article>
+          <article class="escale" id="lieu-estaque" data-lieu="estaque" data-nom="L’Estaque" tabindex="-1">
+            <p class="escale-repere"><span class="carte-point est-terrain" aria-hidden="true"></span><strong>Terrain</strong> <span>L’Estaque, Marseille · novembre 2023</span></p>
+            <h3 class="escale-question"><button type="button" data-ouvrir="estaque">À quels signes <span class="insecable">reconnaît-on</span> qu’une côte s’érode&nbsp;?</button></h3>
+            <div class="escale-suite">
+              <p class="escale-titre">L’Estaque&nbsp;: forçages climatiques et évolution du rivage</p>
+              <p>Une sortie du Master 2 COAST pour lire un rivage&nbsp;: encoche d’érosion, banquette de posidonie, enrochements.</p>
+              <p class="escale-precision">Terrain de formation, avec Christophe Morhange.</p>
+              <p class="escale-liens">
+              <a class="button primary" href="travaux-publications.html#terrain-estaque">Ouvrir la notice du terrain</a>
+              <a class="text-link" href="mediatheque.html#terrain-forcages-climatiques-estaque-2023">Voir l’album</a>
+              </p>
+            </div>
+          </article>
+          <article class="escale" id="lieu-monaco" data-lieu="monaco" data-nom="Monaco" tabindex="-1">
+            <p class="escale-repere"><span class="carte-point est-participation" aria-hidden="true"></span><strong>Participation</strong> <span>Monaco · 8–9 mai 2025</span></p>
+            <h3 class="escale-question"><button type="button" data-ouvrir="monaco">Comment faire cohabiter les différents usages de la mer&nbsp;?</button></h3>
+            <div class="escale-suite">
+              <p class="escale-titre">Colloque INDEMER sur les usages contemporains de la mer</p>
+              <p>J’ai suivi les deux journées de l’Institut du droit économique de la mer, consacrées aux activités en mer et à leurs cadres juridiques.</p>
+              <p class="escale-precision">Participation au colloque.</p>
+              <p class="escale-liens">
+              <a class="button primary" href="participation.html?id=indemer-usages-mer-monaco-2025">Ouvrir la fiche</a>
+              <a class="text-link" href="mediatheque.html#indemer-usages-mer-monaco-2025">Voir l’album</a>
+              </p>
+            </div>
+          </article>
+          <p class="escales-zone"><strong>Et une zone étudiée.</strong> Un sujet de recherche, pas un déplacement.</p>
+          <article class="escale" id="lieu-golfe-de-guinee" data-lieu="golfe-de-guinee" data-nom="Golfe de Guinée" tabindex="-1">
+            <p class="escale-repere"><span class="carte-point est-recherche" aria-hidden="true"></span><strong>Travail de recherche</strong> <span>Golfe de Guinée · zone étudiée</span></p>
+            <h3 class="escale-question"><button type="button" data-ouvrir="golfe-de-guinee">Une règle écrite suffit-elle à rendre une mer plus sûre&nbsp;?</button></h3>
+            <div class="escale-suite">
+              <p class="escale-titre">L’application du droit international de la mer dans le golfe de Guinée</p>
+              <p>Une recherche de fond qui suit le passage de la norme à l’action, avec seize États comparés à des degrés différents.</p>
+              <p class="escale-precision">Zone étudiée, et non lieu de mission. Le manuscrit n’est ni publié ni mis en ligne.</p>
+              <p class="escale-liens">
+              <a class="button primary" href="recherche-droit-mer-golfe-guinee.html">Lire la présentation de la recherche</a>
+              </p>
+            </div>
+          </article>
+          <button type="button" class="escales-remonter" data-remonter hidden><span aria-hidden="true">↑</span> Revenir à la carte</button>
+        </div>
+        <p class="visually-hidden" role="status" data-annonce-lieu data-texte="Lieu choisi :"></p>
+        <p class="carte-note">Dessin simplifié, sans valeur cartographique. Les questions sont des accroches ; les titres exacts figurent dessous.</p>
       </div>
     </section>
 
@@ -187,14 +351,14 @@
           </div>
           <p class="lead">Une question maritime, littorale, juridique ou institutionnelle appelle rarement une seule discipline. Mon approche consiste à croiser les cadres utiles, faire émerger l’essentiel et le transformer en analyse, transmission ou contribution directement exploitable.</p>
         </div>
-        <div class="eyebrow">Domaines mobilisables</div>
-        <div class="grid three">
+        <div class="eyebrow eyebrow-groupe">Domaines mobilisables</div>
+        <div class="grid three grid-compacte">
           <article class="card"><h3>Mer, littoral &amp; institutions</h3><p>Droit de la mer, gouvernance et sécurité maritimes, littoral, environnement marin, économie bleue et action publique.</p></article>
           <article class="card"><h3>Médiation, droit des affaires &amp; régulation</h3><p>Médiation, MARD, espace OHADA, droit international des affaires, propriété intellectuelle et encadrement de l’innovation.</p></article>
           <article class="card"><h3>Territoires, transitions &amp; prospective</h3><p>Afrique, Europe, Méditerranée et Golfe de Guinée, avec une attention aux risques, aux institutions et aux futurs des territoires.</p></article>
         </div>
-        <div class="eyebrow">Trois manières de mobiliser ce parcours</div>
-        <div class="grid three"><a class="card" href="travaux-publications.html"><span class="tagline">Recherche</span><h3>Contribuer à une recherche</h3><p>Pour une équipe ou un programme : croiser le droit, les territoires et les institutions, documenter un sujet et partager une analyse interdisciplinaire.</p></a><a class="card" href="enseignement-transmission-accompagnement.html"><span class="tagline">Transmission</span><h3>Préparer une intervention</h3><p>Pour une université, une école ou un organisme : explorer un séminaire, un atelier ou l’un des trois modules pédagogiques préparés.</p></a><a class="card" href="expertise-missions-contributions.html"><span class="tagline">Contribution professionnelle</span><h3>Éclairer une décision</h3><p>Pour une institution ou un projet : cadrer une question, produire une note, une synthèse ou un diagnostic, et identifier les acteurs et les options.</p></a></div>
+        <div class="eyebrow eyebrow-groupe">Trois manières de mobiliser ce parcours</div>
+        <div class="grid three grid-compacte"><a class="card" href="travaux-publications.html"><span class="tagline">Recherche</span><h3>Contribuer à une recherche</h3><p>Pour une équipe ou un programme : croiser le droit, les territoires et les institutions, documenter un sujet et partager une analyse interdisciplinaire.</p></a><a class="card" href="enseignement-transmission-accompagnement.html"><span class="tagline">Transmission</span><h3>Préparer une intervention</h3><p>Pour une université, une école ou un organisme : explorer un séminaire, un atelier ou l’un des trois modules pédagogiques préparés.</p></a><a class="card" href="expertise-missions-contributions.html"><span class="tagline">Contribution professionnelle</span><h3>Éclairer une décision</h3><p>Pour une institution ou un projet : cadrer une question, produire une note, une synthèse ou un diagnostic, et identifier les acteurs et les options.</p></a></div>
         <p class="section-link"><a class="text-link" href="axes-recherche.html">Explorer mes expertises</a> · <a class="text-link" href="contact.html#sollicitations">Présenter une proposition de collaboration</a></p>
       </div>
     </section>
@@ -253,7 +417,7 @@
         <div class="callout">
           <div>
             <div class="eyebrow">Échangeons</div>
-            <h2>Un sujet à éclairer, un projet à structurer, une expertise à mobiliser ?</h2>
+            <h2>Un sujet à éclairer, un projet à structurer, une expertise à mobiliser&nbsp;?</h2>
             <p>Recherche, enseignement, expertise, intervention, médiation, projet ou coopération : si mon parcours peut contribuer à votre initiative, présentez-moi simplement votre contexte et ce que vous souhaitez explorer.</p>
           </div>
           <a class="button primary" href="contact.html">Parler de votre projet</a>
@@ -264,10 +428,10 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-brand">
-        <img src="assets/img/identity/oby-logo-officiel-footer-sombre.webp" alt="OBY — OUAGA Bokoua Yao" width="257" height="135" loading="lazy">
+        <img src="assets/img/identity/oby-logo-officiel-pied.webp" alt="OBY — OUAGA Bokoua Yao" width="247" height="127" loading="lazy">
       </div>
       <div class="footer-links">
-        <div><h3>Profil</h3><a href="profil.html">Mon profil</a><a href="parcours-recits.html">Parcours en récits</a><a href="experiences-professionnelles.html">Expériences professionnelles</a><a href="interventions.html">Participations &amp; événements</a><a href="distinctions-bourses.html">Bourses, distinctions &amp; accompagnements</a><a href="ecosysteme.html">Réseaux, engagements &amp; initiatives</a></div>
+        <div><h3>Profil</h3><a href="profil.html">Mon profil</a><a href="parcours-recits.html">Parcours en récits</a><a href="experiences-professionnelles.html">Expériences professionnelles</a><a href="interventions.html">Participations &amp; événements</a><a href="distinctions-bourses.html">Bourses, distinctions &amp; accompagnements</a><a href="ecosysteme.html">Réseaux &amp; engagements</a></div>
         <div><h3>Expertise</h3><a href="axes-recherche.html">Domaines d’expertise</a><a href="expertise-missions-contributions.html">Missions &amp; contributions</a><a href="enseignement-transmission-accompagnement.html">Enseignement, transmission &amp; accompagnement</a></div>
         <div><h3>Travaux &amp; recherche</h3><a href="travaux-publications.html">Travaux &amp; publications</a><a href="recherche-droit-mer-golfe-guinee.html">Recherche : le droit de la mer dans le golfe de Guinée</a></div>
         <div><h3>Ressources &amp; exploration</h3><a href="bibliotheque-ressources.html">Bibliothèque &amp; ressources</a><a href="cartographie.html">Cartographie intellectuelle</a><a href="idees-analyses.html">Idées &amp; analyses</a><a href="carnet-idees.html">Carnet d’idées</a><a href="mediatheque.html">Médiathèque</a><a href="veille-agenda.html">Veille &amp; agenda</a><a href="recherche.html">Recherche dans le site</a></div>
@@ -275,15 +439,7 @@
     </div>
     <div class="footer-bottom"><div class="section-inner footer-bottom-inner"><span>© 2026 OUAGA Bokoua Yao</span><span class="footer-legal"><a href="contact.html">Contact</a><a href="mentions-legales.html">Mentions légales</a><a href="mailto:bokouaromeo225@gmail.com">Email public</a></span></div></div>
   </footer>
-  <script>
-    (() => {
-      const header = document.querySelector(".site-header");
-      if (!header || !("ResizeObserver" in window)) return;
-      const sync = () => document.documentElement.style.setProperty("--oby-header-hauteur", header.offsetHeight + "px");
-      sync();
-      new ResizeObserver(sync).observe(header);
-    })();
-  </script>
-  <script src="assets/js/main.js?v=oby-v3-11"></script>
+  <script src="assets/js/main.js?v=oby-v4-1"></script>
+  <script src="assets/js/pages/carte-parcours.js?v=oby-carte-1"></script>
 </body>
 </html>

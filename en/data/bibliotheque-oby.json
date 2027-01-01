@@ -1,0 +1,362 @@
+[
+ {
+  "id": "droits-maritimes-2015-2016",
+  "titre": "Droits maritimes",
+  "auteurs": [],
+  "direction": [
+   "Jean-Pierre Beurier"
+  ],
+  "editeur": "Dalloz",
+  "collection": "Dalloz Action",
+  "annee": "2014",
+  "edition": "3rd edition 2015/2016",
+  "isbn": "9782247138890",
+  "categorie": "Law of the sea, maritime law and maritime security",
+  "sousCategorie": "maritime law",
+  "statutMetadata": "confirmed",
+  "sourceVerification": "https://bibliotheque.lefebvre-dalloz.fr/ouvrage/dalloz-action/droits-maritimes-2015-2016_9782247138890",
+  "note": ""
+ },
+ {
+  "id": "traite-droit-international-mer",
+  "titre": "Traité de droit international de la mer",
+  "auteurs": [],
+  "direction": [
+   "Mathias Forteau",
+   "Jean-Marc Thouvenin"
+  ],
+  "editeur": "Pedone",
+  "collection": "",
+  "annee": "2017",
+  "edition": "",
+  "isbn": "9782233008503",
+  "categorie": "Law of the sea, maritime law and maritime security",
+  "sousCategorie": "law of the sea",
+  "statutMetadata": "confirmed",
+  "sourceVerification": "https://pedone.info/livre/traite-de-droit-international-de-la-mer/",
+  "note": ""
+ },
+ {
+  "id": "securite-maritime-integration-europeenne",
+  "titre": "Sécurité maritime et intégration européenne",
+  "auteurs": [
+   "Peter Langlais"
+  ],
+  "direction": [],
+  "editeur": "Bruylant",
+  "collection": "Droit de l'Union européenne - Thèses",
+  "annee": "2018",
+  "edition": "1st edition",
+  "isbn": "9782802760436",
+  "categorie": "Law of the sea, maritime law and maritime security",
+  "sousCategorie": "European maritime security",
+  "statutMetadata": "confirmed",
+  "sourceVerification": "https://www.larcier-intersentia.com/fr/securite-maritime-integration-europeenne-9782802760436.html",
+  "note": ""
+ },
+ {
+  "id": "droit-international-surete-maritime-2002-afrique",
+  "titre": "Le droit international de la sûreté maritime de 2002 en Afrique subsaharienne",
+  "auteurs": [
+   "Paulette Ngo Mbogba-Mikano"
+  ],
+  "direction": [],
+  "editeur": "L'Harmattan",
+  "collection": "Affaires maritimes et Transports",
+  "annee": "2015",
+  "edition": "",
+  "isbn": "9782343072883",
+  "categorie": "Law of the sea, maritime law and maritime security",
+  "sousCategorie": "maritime security",
+  "statutMetadata": "confirmed",
+  "sourceVerification": "https://www.editions-harmattan.fr/catalogue/livre/le-droit-international-de-la-surete-maritime-de-2002-en-afrique-subsaharienne/26954",
+  "note": ""
+ },
+ {
+  "id": "geopolitique-maritime-golfe-guinee-xxie",
+  "titre": "Géopolitique maritime du golfe de Guinée au XXIe siècle",
+  "auteurs": [
+   "Samuel Sylvin Ndutumu"
+  ],
+  "direction": [],
+  "editeur": "L'Harmattan",
+  "collection": "Harmattan Cameroun",
+  "annee": "2013",
+  "edition": "",
+  "isbn": "9782336008974",
+  "categorie": "Law of the sea, maritime law and maritime security",
+  "sousCategorie": "Gulf of Guinea",
+  "statutMetadata": "confirmed",
+  "sourceVerification": "https://www.editions-harmattan.fr/catalogue/livre/geopolitique-maritime-du-golfe-de-guinee-au-xxie-siecle/35697",
+  "note": ""
+ },
+ {
+  "id": "dictionnaire-droit-international-public",
+  "titre": "Dictionnaire de droit international public",
+  "auteurs": [],
+  "direction": [
+   "Jean Salmon"
+  ],
+  "editeur": "Bruylant",
+  "collection": "",
+  "annee": "2001",
+  "edition": "",
+  "isbn": "9782802715207",
+  "categorie": "Public international law, international relations and international organisations",
+  "sousCategorie": "legal dictionary",
+  "statutMetadata": "confirmed",
+  "sourceVerification": "https://www.lgdj.fr/dictionnaire-de-droit-international-public-9782802715207.html",
+  "note": ""
+ },
+ {
+  "id": "droit-international-carreau-marrella",
+  "titre": "Droit international",
+  "auteurs": [
+   "Dominique Carreau",
+   "Fabrizio Marrella"
+  ],
+  "direction": [],
+  "editeur": "Pedone",
+  "collection": "",
+  "annee": "2018",
+  "edition": "",
+  "isbn": "9782233008718",
+  "categorie": "Public international law, international relations and international organisations",
+  "sousCategorie": "international law",
+  "statutMetadata": "confirmed",
+  "sourceVerification": "https://pedone.info/site/wp-content/uploads/2018/05/Mailing-Droit-International-Carreau-Manuel-2018_Mise-en-page-1-copie.pdf",
+  "note": ""
+ },
+ {
+  "id": "droit-international-public-daillier-forteau-pellet",
+  "titre": "Droit international public",
+  "auteurs": [
+   "Patrick Daillier",
+   "Mathias Forteau",
+   "Alain Pellet",
+   "Alina Miron",
+   "Nguyen Quoc Dinh"
+  ],
+  "direction": [],
+  "editeur": "LGDJ",
+  "collection": "Traités",
+  "annee": "2022",
+  "edition": "9th edition",
+  "isbn": "9782275037103",
+  "categorie": "Public international law, international relations and international organisations",
+  "sousCategorie": "public international law",
+  "statutMetadata": "confirmed",
+  "sourceVerification": "https://www.lgdj.fr/droit-international-public-9782275037103.html",
+  "note": ""
+ },
+ {
+  "id": "droit-commerce-international-racine-siiriainen",
+  "titre": "Droit du commerce international",
+  "auteurs": [
+   "Jean-Baptiste Racine",
+   "Fabrice Siiriainen"
+  ],
+  "direction": [],
+  "editeur": "Dalloz",
+  "collection": "Cours Dalloz",
+  "annee": "2018",
+  "edition": "3rd edition",
+  "isbn": "9782247151899",
+  "categorie": "Public international law, international relations and international organisations",
+  "sousCategorie": "international trade",
+  "statutMetadata": "confirmed",
+  "sourceVerification": "https://www.librest.com/livres/droit-du-commerce-international-jean-baptiste-racine-fabrice-siiriainen_0-4743030_9782247151899.html",
+  "note": ""
+ },
+ {
+  "id": "traite-droit-organisations-internationales",
+  "titre": "Traité de droit des organisations internationales",
+  "auteurs": [],
+  "direction": [
+   "Evelyne Lagrange",
+   "Jean-Marc Sorel"
+  ],
+  "editeur": "LGDJ",
+  "collection": "Traités",
+  "annee": "2013",
+  "edition": "",
+  "isbn": "9782275035901",
+  "categorie": "Public international law, international relations and international organisations",
+  "sousCategorie": "international organisations",
+  "statutMetadata": "confirmed",
+  "sourceVerification": "https://www.lgdj-editions.fr/livres/traite-de-droit-des-organisations-internationales/9782275035901",
+  "note": ""
+ },
+ {
+  "id": "droit-administratif-biens-morand-bourdon-poulet",
+  "titre": "Droit administratif des biens",
+  "auteurs": [
+   "Jacqueline Morand-Deviller",
+   "Pierre Bourdon",
+   "Florian Poulet"
+  ],
+  "direction": [],
+  "editeur": "LGDJ",
+  "collection": "Cours",
+  "annee": "2024",
+  "edition": "13th edition",
+  "isbn": "9782275142432",
+  "categorie": "Public, administrative and constitutional law",
+  "sousCategorie": "administrative law",
+  "statutMetadata": "confirmed",
+  "sourceVerification": "https://www.lgdj.fr/droit-administratif-des-biens-9782275142432.html",
+  "note": ""
+ },
+ {
+  "id": "arbitrage-droit-public",
+  "titre": "L’arbitrage en droit public",
+  "auteurs": [],
+  "direction": [
+   "David Renders",
+   "Pierre Delvolvé",
+   "Thierry Tanquerel"
+  ],
+  "editeur": "Bruylant",
+  "collection": "",
+  "annee": "2010",
+  "edition": "",
+  "isbn": "9782802728634",
+  "categorie": "Public, administrative and constitutional law",
+  "sousCategorie": "public law arbitration",
+  "statutMetadata": "confirmed",
+  "sourceVerification": "https://books.google.com/books/about/L_arbitrage_en_droit_public.html?id=_QU1swEACAAJ",
+  "note": ""
+ },
+ {
+  "id": "securite-en-droit-public",
+  "titre": "La sécurité en droit public",
+  "auteurs": [
+   "Urbain Ngampio-Obélé-Bélé"
+  ],
+  "direction": [],
+  "editeur": "Institut Universitaire Varenne",
+  "collection": "Colloques & Essais, tome 61",
+  "annee": "2018",
+  "edition": "",
+  "isbn": "9782370321626",
+  "categorie": "Public, administrative and constitutional law",
+  "sousCategorie": "public law",
+  "statutMetadata": "confirmed",
+  "sourceVerification": "https://www.lgdj.fr/la-securite-en-droit-public-9782370321626.html",
+  "note": ""
+ },
+ {
+  "id": "methode-mediation-lempereur-salzer-colson",
+  "titre": "Méthode de médiation. Au cœur de la conciliation",
+  "auteurs": [
+   "Alain Pekar Lempereur",
+   "Jacques Salzer",
+   "Aurélien Colson"
+  ],
+  "direction": [],
+  "editeur": "Dunod",
+  "collection": "",
+  "annee": "2018",
+  "edition": "",
+  "isbn": "9782100780822",
+  "categorie": "Mediation, negotiation, arbitration and dispute settlement",
+  "sousCategorie": "mediation",
+  "statutMetadata": "confirmed",
+  "sourceVerification": "https://www.librest.com/livres/methode-de-mediation--au-coeur-de-la-conciliation-alain-pekar-lempereur-jacques-salzer-aurelien-colson_0-4932292_9782100780822.html",
+  "note": "A single public record is kept for this work."
+ },
+ {
+  "id": "dictionnaire-mediation-modes-amiables",
+  "titre": "Dictionnaire de la médiation et d’autres modes amiables",
+  "auteurs": [],
+  "direction": [
+   "Jean A. Mirimanoff"
+  ],
+  "editeur": "Bruylant",
+  "collection": "Paradigme - Vocabulaire",
+  "annee": "2019",
+  "edition": "1st edition",
+  "isbn": "9782390132622",
+  "categorie": "Mediation, negotiation, arbitration and dispute settlement",
+  "sousCategorie": "dictionary / mediation",
+  "statutMetadata": "confirmed",
+  "sourceVerification": "https://www.lgdj.fr/dictionnaire-de-la-mediation-et-d-autres-modes-amiables-9782390132622.html",
+  "note": ""
+ },
+ {
+  "id": "guide-modes-amiables-resolution-differends",
+  "titre": "Guide des modes amiables de résolution des différends",
+  "auteurs": [],
+  "direction": [
+   "Soraya Amrani-Mekki"
+  ],
+  "editeur": "LexisNexis",
+  "collection": "Les guides",
+  "annee": "2020",
+  "edition": "",
+  "isbn": "9782711025619",
+  "categorie": "Mediation, negotiation, arbitration and dispute settlement",
+  "sousCategorie": "ADR",
+  "statutMetadata": "confirmed",
+  "sourceVerification": "https://ci.nii.ac.jp/ncid/BD06682361",
+  "note": "2020-2021 edition confirmed; exact edition to be confirmed."
+ },
+ {
+  "id": "introduction-geographie-humaine",
+  "titre": "Introduction à la géographie humaine",
+  "auteurs": [
+   "Antoine S. Bailly",
+   "Hubert Béguin",
+   "Renato Scariati"
+  ],
+  "direction": [],
+  "editeur": "Armand Colin",
+  "collection": "",
+  "annee": "2016",
+  "edition": "9th edition",
+  "isbn": "9782200611552",
+  "categorie": "Geography, coasts, environment and territories",
+  "sousCategorie": "human geography",
+  "statutMetadata": "confirmed",
+  "sourceVerification": "https://www.e.leclerc/fp/9782200611552",
+  "note": ""
+ },
+ {
+  "id": "littoraux-enjeux-dynamiques",
+  "titre": "Les littoraux : enjeux et dynamiques",
+  "auteurs": [
+   "Mongi Bourgou",
+   "Jean-Marie Miossec"
+  ],
+  "direction": [],
+  "editeur": "PUF",
+  "collection": "Licence",
+  "annee": "2010",
+  "edition": "",
+  "isbn": "9782130574330",
+  "categorie": "Geography, coasts, environment and territories",
+  "sousCategorie": "coasts",
+  "statutMetadata": "confirmed",
+  "sourceVerification": "https://musee-stendhal.bm-grenoble.fr/MUSEE-STENDHAL/doc/SYRACUSE/362622/les-littoraux-enjeux-et-dynamiques-mongi-bourgou-jean-marie-miossec?_lg=fr-FR",
+  "note": ""
+ },
+ {
+  "id": "dictionnaire-geographie-george-verger",
+  "titre": "Dictionnaire de la géographie",
+  "auteurs": [],
+  "direction": [
+   "Pierre George",
+   "Fernand Verger"
+  ],
+  "editeur": "PUF",
+  "collection": "Quadrige",
+  "annee": "2013",
+  "edition": "4th edition, revised and corrected",
+  "isbn": "9782130608295",
+  "categorie": "Methodology, dictionaries and research tools",
+  "sousCategorie": "dictionary of geography",
+  "statutMetadata": "confirmed",
+  "sourceVerification": "https://www.decitre.fr/livres/dictionnaire-de-la-geographie-9782130608295.html",
+  "note": ""
+ }
+]

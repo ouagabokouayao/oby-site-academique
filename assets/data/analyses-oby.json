@@ -5,31 +5,81 @@
       "id": "gouverner-mer",
       "titre": "Gouverner la mer",
       "resume": "Droit international de la mer, souveraineté, sécurité maritime, institutions et coopération régionale.",
-      "ordre": 1
+      "ordre": 1,
+      "a_lire": [
+        {
+          "libelle": "La recherche sur le golfe de Guinée",
+          "url": "recherche-droit-mer-golfe-guinee.html"
+        },
+        {
+          "libelle": "Le stage au Tribunal du droit de la mer",
+          "url": "participation.html?id=tidm-hambourg-2019"
+        }
+      ]
     },
     {
       "id": "littoral-climat-transitions",
       "titre": "Littoral, climat & transitions",
       "resume": "Vulnérabilités côtières, adaptation, environnement marin, usages des territoires littoraux et aménagement.",
-      "ordre": 2
+      "ordre": 2,
+      "a_lire": [
+        {
+          "libelle": "La zone côtière en droit ivoirien",
+          "url": "travaux-publications.html#zone-cotiere-ivoirienne"
+        },
+        {
+          "libelle": "Aires marines protégées et climat",
+          "url": "travaux-publications.html#m2-coast-amp-climat"
+        }
+      ]
     },
     {
       "id": "mediation-confiance-differends",
       "titre": "Médiation, confiance & différends",
       "resume": "Prévention et règlement amiable des différends, négociation, indépendance, impartialité et construction de la confiance.",
-      "ordre": 3
+      "ordre": 3,
+      "a_lire": [
+        {
+          "libelle": "Indépendance et impartialité du médiateur",
+          "url": "travaux-publications.html#cmo-ohada-mediation"
+        },
+        {
+          "libelle": "Les simulations à l’ERSUMA",
+          "url": "participation.html?id=ersuma-simulations-mediation-2026"
+        }
+      ]
     },
     {
       "id": "innovation-technologie-pi",
       "titre": "Innovation, technologie & propriété intellectuelle",
       "resume": "Technologies, régulation, propriété intellectuelle et transformations des pratiques juridiques et institutionnelles.",
-      "ordre": 4
+      "ordre": 4,
+      "a_lire": [
+        {
+          "libelle": "Innovation et sécurisation maritime",
+          "url": "travaux-publications.html#desu-innovation-maritime"
+        },
+        {
+          "libelle": "Sprint for Impact, ZEBOX",
+          "url": "participation.html?id=sprint-for-impact-zebox-2026"
+        }
+      ]
     },
     {
       "id": "economie-bleue-finance-valeur",
       "titre": "Économie bleue, finance & valeur",
       "resume": "Économie maritime, financement des activités de la mer, chaînes de valeur et prospective des espaces marins.",
-      "ordre": 5
+      "ordre": 5,
+      "a_lire": [
+        {
+          "libelle": "La levée de fonds vue par l’investisseur",
+          "url": "participation.html?id=arbois-levee-fonds-investisseur-2025"
+        },
+        {
+          "libelle": "Rencontres de l’économie bleue",
+          "url": "participation.html?id=rencontres-economie-bleue-institut-ocean-2026"
+        }
+      ]
     }
   ],
   "analyses": []

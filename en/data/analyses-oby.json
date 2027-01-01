@@ -1,0 +1,86 @@
+{
+ "version": "oby-analyses-v1",
+ "collections": [
+  {
+   "id": "gouverner-mer",
+   "titre": "Governing the sea",
+   "resume": "International law of the sea, sovereignty, maritime security, institutions and regional cooperation.",
+   "ordre": 1,
+   "a_lire": [
+    {
+     "libelle": "The research on the Gulf of Guinea",
+     "url": "research-law-of-the-sea-gulf-of-guinea.html"
+    },
+    {
+     "libelle": "The internship at the Tribunal for the Law of the Sea",
+     "url": "event.html?id=tidm-hambourg-2019"
+    }
+   ]
+  },
+  {
+   "id": "littoral-climat-transitions",
+   "titre": "Coast, climate & transitions",
+   "resume": "Coastal vulnerabilities, adaptation, marine environment, uses of coastal territories and planning.",
+   "ordre": 2,
+   "a_lire": [
+    {
+     "libelle": "The coastal zone in Ivorian law",
+     "url": "works-publications.html#zone-cotiere-ivoirienne"
+    },
+    {
+     "libelle": "Marine protected areas and climate",
+     "url": "works-publications.html#m2-coast-amp-climat"
+    }
+   ]
+  },
+  {
+   "id": "mediation-confiance-differends",
+   "titre": "Mediation, trust & disputes",
+   "resume": "Prevention and amicable settlement of disputes, negotiation, independence, impartiality and building trust.",
+   "ordre": 3,
+   "a_lire": [
+    {
+     "libelle": "Independence and impartiality of the mediator",
+     "url": "works-publications.html#cmo-ohada-mediation"
+    },
+    {
+     "libelle": "The simulations at ERSUMA",
+     "url": "event.html?id=ersuma-simulations-mediation-2026"
+    }
+   ]
+  },
+  {
+   "id": "innovation-technologie-pi",
+   "titre": "Innovation, technology & intellectual property",
+   "resume": "Technologies, regulation, intellectual property and changes in legal and institutional practice.",
+   "ordre": 4,
+   "a_lire": [
+    {
+     "libelle": "Innovation and maritime security",
+     "url": "works-publications.html#desu-innovation-maritime"
+    },
+    {
+     "libelle": "Sprint for Impact, ZEBOX",
+     "url": "event.html?id=sprint-for-impact-zebox-2026"
+    }
+   ]
+  },
+  {
+   "id": "economie-bleue-finance-valeur",
+   "titre": "Blue economy, finance & value",
+   "resume": "Maritime economy, financing of activities at sea, value chains and foresight for marine spaces.",
+   "ordre": 5,
+   "a_lire": [
+    {
+     "libelle": "Fundraising as the investor sees it",
+     "url": "event.html?id=arbois-levee-fonds-investisseur-2025"
+    },
+    {
+     "libelle": "Blue Economy Meetings",
+     "url": "event.html?id=rencontres-economie-bleue-institut-ocean-2026"
+    }
+   ]
+  }
+ ],
+ "analyses": []
+}

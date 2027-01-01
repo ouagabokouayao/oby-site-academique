@@ -46,7 +46,7 @@
   const canonical = document.querySelector('link[rel="canonical"]');
   if (!canonical) return;
   const uri = new URL(canonical.href);
-  const publicPath = /^\/(?:[a-z][a-z0-9-]*\.html)?$/.test(uri.pathname) ||
+  const publicPath = /^\/en\/(?:ersuma-alumni-2026\/)?(?:[a-z][a-z0-9-]*\.html)?$/.test(uri.pathname) || /^\/(?:[a-z][a-z0-9-]*\.html)?$/.test(uri.pathname) ||
     /^\/alumni-ersuma-2026\/(?:[a-z][a-z0-9-]*\.html)?$/.test(uri.pathname);
   const localAlias = uri.pathname.endsWith('/') ? uri.pathname + 'index.html' : null;
   if (uri.origin !== site || uri.search || uri.hash || !publicPath ||

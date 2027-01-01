@@ -20,6 +20,18 @@
 //   references         [{ libelle, url }]                   — facultatif
 //   liens              [{ libelle, url }] renvois internes  — facultatif
 //   ordre              entier, tri décroissant d'importance — facultatif
+//   format             analyse (par défaut), article, ressource, recit, video,
+//                      podcast, webinaire ou lettre         — facultatif
+//
+// Vidéo, podcast et webinaire vivent seuls : aucun texte ne leur est exigé.
+//   media              { type: "video" | "audio", fichier, affiche, sous_titres,
+//                        url, duree_secondes, legende }     — vidéo, podcast, replay
+//   transcription      ["…"]                                — ou sous_titres
+//   evenement          { debut, lieu, acces: { libelle, url },
+//                        intervenants: [{ nom, fonction }], programme: ["…"] }
+//                                                           — webinaire
+// scripts/qa_site.py refuse un média sans fichier réel, sans durée ou sans
+// transcription ni sous-titres, et un article sans référence de parution.
 //
 // Aucun champ de travail, de brouillon ou de back-office ne doit entrer dans ce
 // fichier : le dépôt est public, ce qui y est servi est lisible.
@@ -27,7 +39,7 @@
 // Tout le fichier vit dans une portée close : `main.js` est chargé sur les mêmes
 // pages et aucun nom ne doit fuir dans la portée globale.
 (() => {
-const CATALOGUE_ANALYSES = "assets/data/analyses-oby.json?v=oby-v3-11";
+const CATALOGUE_ANALYSES = "assets/data/analyses-oby.json?v=oby-v4-1";
 
 const proteger = (valeur) =>
   String(valeur ?? "")
@@ -86,11 +98,39 @@ const dateLisible = (valeur) => {
   return new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "long", year: "numeric" }).format(date);
 };
 
+const FORMATS = {
+  analyse: "Analyse",
+  article: "Article publié",
+  ressource: "Ressource pédagogique",
+  recit: "Récit",
+  video: "Vidéo",
+  podcast: "Podcast",
+  webinaire: "Webinaire",
+  lettre: "Lettre OBY",
+};
+const formatDe = (analyse) => (FORMATS[analyse.format] ? analyse.format : "analyse");
+
+const dureeLisible = (secondes) => {
+  const total = Math.round(Number(secondes) || 0);
+  if (!total) {
+    return "";
+  }
+  const minutes = Math.floor(total / 60);
+  const reste = total % 60;
+  return [minutes ? `${minutes} min` : "", reste ? `${reste} s` : ""].filter(Boolean).join(" ");
+};
+
+const reperesTemps = (analyse) => [
+  dateLisible(analyse.evenement?.debut || analyse.date_publication),
+  dureeLisible(analyse.media?.duree_secondes),
+  analyse.lecture_minutes ? `${analyse.lecture_minutes} min de lecture` : "",
+];
+
 const ligneMeta = (analyse, collections) =>
   [
+    formatDe(analyse) === "analyse" ? "" : FORMATS[formatDe(analyse)],
     titreCollection(collections, analyse.collection),
-    dateLisible(analyse.date_publication),
-    analyse.lecture_minutes ? `${analyse.lecture_minutes} min de lecture` : "",
+    ...reperesTemps(analyse),
   ]
     .filter(Boolean)
     .join(" · ");
@@ -112,14 +152,17 @@ const ligneMeta = (analyse, collections) =>
   const reinitialiser = racine.querySelector("[data-analyses-reset]");
   const champRecherche = controles?.elements.q;
   const selectCollection = controles?.elements.collection;
+  const selectFormat = controles?.elements.format;
+  // Tant que tout est une analyse, on compte des analyses ; ensuite, des contenus.
+  let nom = "analyse";
 
   const compte = (nombre) =>
-    nombre === 0 ? "Aucune analyse" : `${nombre} analyse${nombre > 1 ? "s" : ""}`;
+    nombre === 0 ? (nom === "analyse" ? "Aucune analyse" : "Aucun contenu") : `${nombre} ${nom}${nombre > 1 ? "s" : ""}`;
 
   const carte = (analyse, collections) => {
     const secondaire = [
-      dateLisible(analyse.date_publication),
-      analyse.lecture_minutes ? `${analyse.lecture_minutes} min de lecture` : "",
+      formatDe(analyse) === "analyse" ? "" : FORMATS[formatDe(analyse)],
+      ...reperesTemps(analyse),
     ]
       .filter(Boolean)
       .join(" · ");
@@ -152,16 +195,24 @@ const ligneMeta = (analyse, collections) =>
       ${catalogueVide ? "" : `<p class="analysis-card-meta">${compte(nombre)}</p>`}
     `;
 
+    // En attendant ses premiers textes, une collection mène à ce qui existe déjà.
+    const aLire = nombre
+      ? ""
+      : (collection.a_lire || [])
+          .map((lien) => `<li><a href="${proteger(lien.url)}">${proteger(lien.libelle)}</a></li>`)
+          .join("");
+
     // Quand la collection a des textes, la carte entière devient la cible :
     // un seul geste à la souris comme au clavier.
     return nombre
       ? `<a class="card analysis-collection is-open" href="#catalogue" data-analyses-filter="${proteger(collection.id)}">${corps}</a>`
-      : `<article class="card analysis-collection">${corps}</article>`;
+      : `<article class="card analysis-collection">${corps}${aLire ? `<p class="collection-a-lire">À lire dès maintenant</p><ul class="collection-liens">${aLire}</ul>` : ""}</article>`;
   };
 
   const rendre = ({ collections, analyses }) => {
     const requete = normaliser(champRecherche?.value || "");
     const collection = selectCollection?.value || "";
+    const format = selectFormat?.value || "";
     const filtrees = analyses.filter((analyse) => {
       const texte = normaliser(
         [
@@ -173,7 +224,8 @@ const ligneMeta = (analyse, collections) =>
       );
       const correspondRequete = !requete || texte.includes(requete);
       const correspondCollection = !collection || analyse.collection === collection;
-      return correspondRequete && correspondCollection;
+      const correspondFormat = !format || formatDe(analyse) === format;
+      return correspondRequete && correspondCollection && correspondFormat;
     });
 
     if (compteur) {
@@ -192,13 +244,27 @@ const ligneMeta = (analyse, collections) =>
     }
 
     if (reinitialiser) {
-      reinitialiser.hidden = !requete && !collection;
+      reinitialiser.hidden = !requete && !collection && !format;
     }
   };
 
   chargerCatalogue()
     .then(({ collections, analyses }) => {
       const catalogueVide = analyses.length === 0;
+      // Le filtre par format n'apparaît que lorsqu'il a de quoi filtrer.
+      const presents = Object.keys(FORMATS).filter((format) => analyses.some((analyse) => formatDe(analyse) === format));
+      if (presents.some((format) => format !== "analyse")) {
+        nom = "contenu";
+      }
+      if (selectFormat && presents.length > 1) {
+        presents.forEach((format) => {
+          const option = document.createElement("option");
+          option.value = format;
+          option.textContent = FORMATS[format];
+          selectFormat.appendChild(option);
+        });
+        racine.querySelector("[data-analyses-format]").hidden = false;
+      }
 
       if (grilleCollections) {
         grilleCollections.innerHTML = collections
@@ -212,7 +278,7 @@ const ligneMeta = (analyse, collections) =>
       if (annonce) {
         annonce.innerHTML = catalogueVide
           ? "Les cinq collections sont ouvertes : les premières analyses y paraîtront au fil des publications."
-          : `<strong data-collections-total>${collections.length}</strong> collections · <strong data-analyses-total>${analyses.length}</strong> analyses publiées.`;
+          : `<strong data-collections-total>${collections.length}</strong> collections · <strong data-analyses-total>${analyses.length}</strong> ${nom}${analyses.length > 1 ? "s" : ""} en ligne.`;
       }
 
       if (selectCollection) {
@@ -288,7 +354,10 @@ const ligneMeta = (analyse, collections) =>
 
   const identifiant = new URLSearchParams(window.location.search).get("id") || "";
 
+  const prete = () => racine.classList.remove("en-attente");
+
   const introuvable = (message) => {
+    prete();
     if (titre) titre.textContent = "Analyse introuvable";
     if (meta) meta.textContent = "";
     if (chapeau) chapeau.textContent = message;
@@ -296,6 +365,8 @@ const ligneMeta = (analyse, collections) =>
     if (vide) vide.hidden = true;
     if (sectionVoisins) sectionVoisins.hidden = true;
     if (sommaire) sommaire.hidden = true;
+    const retour = document.querySelector("[data-analyse-retour]");
+    if (retour) retour.hidden = false;
   };
 
   if (!identifiant) {
@@ -321,6 +392,37 @@ const ligneMeta = (analyse, collections) =>
 
       const blocs = [];
       const parties = [];
+
+      const media = analyse.media;
+      if (media?.fichier || media?.url) {
+        const source = proteger(media.fichier || "");
+        const pistes = media.sous_titres
+          ? `<track kind="subtitles" srclang="fr" label="Français" src="${proteger(media.sous_titres)}" default>`
+          : "";
+        const lecteur = !media.fichier
+          ? ""
+          : media.type === "audio"
+            ? `<audio controls preload="metadata" src="${source}"></audio>`
+            : `<video controls preload="metadata" playsinline src="${source}"${media.affiche ? ` poster="${proteger(media.affiche)}"` : ""}>${pistes}</video>`;
+        const ailleurs = media.url
+          ? `<a href="${proteger(media.url)}" target="_blank" rel="noopener">${media.fichier ? "Voir aussi sur sa plateforme" : "Ouvrir sur sa plateforme"}</a>`
+          : "";
+        const legende = [media.legende ? proteger(media.legende) : "", ailleurs].filter(Boolean).join(" · ");
+        blocs.push(`<figure class="analyse-media">${lecteur}${legende ? `<figcaption>${legende}</figcaption>` : ""}</figure>`);
+      }
+
+      const evenement = analyse.evenement;
+      if (evenement) {
+        const liste = (valeurs) => `<ul>${valeurs.map((valeur) => `<li>${valeur}</li>`).join("")}</ul>`;
+        const lignes = [
+          ["Date", evenement.debut ? proteger(dateLisible(evenement.debut)) : ""],
+          ["Lieu", proteger(evenement.lieu || "")],
+          ["Accès", evenement.acces?.url ? `<a href="${proteger(evenement.acces.url)}">${proteger(evenement.acces.libelle)}</a>` : proteger(evenement.acces?.libelle || "")],
+          ["Intervenants", (evenement.intervenants || []).length ? liste(evenement.intervenants.map((personne) => [personne.nom, personne.fonction].filter(Boolean).map(proteger).join(", "))) : ""],
+          ["Programme", (evenement.programme || []).length ? liste(evenement.programme.map(proteger)) : ""],
+        ].filter(([, valeur]) => valeur);
+        blocs.push(`<dl class="analyse-pratique">${lignes.map(([terme, valeur]) => `<div><dt>${terme}</dt><dd>${valeur}</dd></div>`).join("")}</dl>`);
+      }
       (analyse.sections || []).forEach((section, position) => {
         if (section?.titre) {
           // L'ancre est dérivée du rang, pas du titre : elle reste stable même si
@@ -333,6 +435,12 @@ const ligneMeta = (analyse, collections) =>
           blocs.push(`<p>${proteger(paragraphe)}</p>`);
         });
       });
+
+      if (Array.isArray(analyse.transcription) && analyse.transcription.length) {
+        blocs.push(
+          `<details class="collection-disclosure"><summary><span>Accessibilité</span><strong>Lire la transcription</strong></summary><div class="disclosure-body">${analyse.transcription.map((paragraphe) => `<p>${proteger(paragraphe)}</p>`).join("")}</div></details>`
+        );
+      }
 
       if (Array.isArray(analyse.axes) && analyse.axes.length) {
         const pastilles = analyse.axes
@@ -383,6 +491,8 @@ const ligneMeta = (analyse, collections) =>
           sommaireRepli.open = window.matchMedia("(min-width: 1180px)").matches;
         }
       }
+
+      prete();
 
       // Navigation de lecture : les textes voisins de la même collection.
       const famille = analyses.filter((entree) => entree.collection === analyse.collection);

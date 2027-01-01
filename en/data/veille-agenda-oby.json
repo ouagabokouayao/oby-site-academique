@@ -1,0 +1,101 @@
+[
+ {
+  "id": "plan-bleu-rendez-vous-aires-marines-protegees",
+  "titre": "Plan Bleu — Event on marine protected areas",
+  "type": "Institutional resource",
+  "date_evenement": "2024-07-02",
+  "organisateur": "Plan Bleu",
+  "zone": "Mediterranean",
+  "axes": [
+   "marine protected areas",
+   "Mediterranean",
+   "biodiversity",
+   "costs and benefits",
+   "environmental governance"
+  ],
+  "statut": "Archive",
+  "resume": "Plan Bleu event on the costs and benefits of marine protected areas, used as a monitoring resource on Mediterranean governance, marine biodiversity and protection policies.",
+  "interet_oby": "This resource sheds light on the economic assessment of marine protected areas and governance trade-offs in the Mediterranean.",
+  "lien_source": "",
+  "affichage_accueil": false,
+  "ordre": 4,
+  "image": "",
+  "video": ""
+ },
+ {
+  "id": "imo-securite-maritime-golfe-guinee",
+  "titre": "IMO — maritime security, piracy and the Gulf of Guinea",
+  "type": "Institutional resource",
+  "date_evenement": "",
+  "organisateur": "International Maritime Organization",
+  "zone": "Gulf of Guinea · West and Central Africa",
+  "axes": [
+   "maritime security",
+   "maritime governance",
+   "Gulf of Guinea"
+  ],
+  "statut": "Reference point",
+  "resume": "IMO institutional page on maritime security, piracy, the ISPS Code, cyber risks and initiatives linked to the Gulf of Guinea.",
+  "interet_oby": "This reference point supports a legal and institutional reading of maritime security in African waters.",
+  "lien_source": "https://www.imo.org/en/ourwork/security/pages/default.aspx",
+  "affichage_accueil": true,
+  "ordre": 6
+ },
+ {
+  "id": "ocean-decade-call-actions-2026",
+  "titre": "Ocean Decade — Call for Decade Actions No. 11/2026",
+  "type": "Call for contributions",
+  "date_evenement": "",
+  "organisateur": "UNESCO-IOC · Ocean Decade",
+  "zone": "International",
+  "axes": [
+   "innovation",
+   "ocean science",
+   "foresight"
+  ],
+  "statut": "Partly closed",
+  "resume": "A three-part Ocean Decade call. Expressions of interest for programmes (31 May 2026), then proposals for programmes and projects (31 August 2026), are closed; according to the text of the call, contributions to the Decade are accepted on a rolling basis.",
+  "interet_oby": "This reference point connects research, innovation, ocean governance and structured scientific contribution.",
+  "lien_source": "https://oceandecade.org/call-for-decade-actions-11-2026/",
+  "affichage_accueil": true,
+  "ordre": 7
+ },
+ {
+  "id": "fao-peche-inn-cadre-international",
+  "titre": "FAO — IUU fishing and international instruments",
+  "type": "Institutional resource",
+  "date_evenement": "",
+  "organisateur": "Food and Agriculture Organization of the United Nations",
+  "zone": "International · coastal States · fisheries",
+  "axes": [
+   "IUU fishing",
+   "fishery resources",
+   "blue economy"
+  ],
+  "statut": "Reference point",
+  "resume": "FAO resource on illegal, unreported and unregulated fishing and its effects on marine ecosystems, food security and control capacity.",
+  "interet_oby": "This reference point connects the blue economy, coastal sovereignty, maritime crime and the sustainable governance of marine resources.",
+  "lien_source": "https://www.fao.org/iuu-fishing/en/",
+  "affichage_accueil": true,
+  "ordre": 8
+ },
+ {
+  "id": "ocean-decade-conference-2027-rio",
+  "titre": "Ocean Decade Conference 2027 — Rio de Janeiro",
+  "type": "Event",
+  "date_evenement": "2027-04-07 au 2027-04-09",
+  "organisateur": "UNESCO-IOC · Ocean Decade",
+  "zone": "Rio de Janeiro · International",
+  "axes": [
+   "ocean science",
+   "international cooperation",
+   "foresight"
+  ],
+  "statut": "To follow",
+  "resume": "Ocean Decade conference announced in Rio de Janeiro to bring the international ocean community together around action for the ocean.",
+  "interet_oby": "This reference point follows an important space for the links between science, public policy, foresight and maritime governance.",
+  "lien_source": "https://oceandecade.org/events/2027-ocean-decade-conference/",
+  "affichage_accueil": false,
+  "ordre": 9
+ }
+]

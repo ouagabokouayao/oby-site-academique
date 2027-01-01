@@ -10,20 +10,26 @@
   <meta name="author" content="OUAGA Bokoua Yao">
   <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
   <link rel="canonical" href="https://www.ouagabokouayao.com/participation.html">
+  <link rel="alternate" hreflang="fr" href="https://www.ouagabokouayao.com/participation.html">
+  <link rel="alternate" hreflang="en" href="https://www.ouagabokouayao.com/en/event.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.ouagabokouayao.com/participation.html">
   <meta property="og:title" content="Participation — OUAGA Bokoua Yao">
   <meta property="og:description" content="Contexte, rôle établi, thématiques associées et sources officielles d'une participation du parcours de OUAGA Bokoua Yao.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://www.ouagabokouayao.com/assets/img/social/oby-og-image.png">
+  <meta property="og:image" content="https://www.ouagabokouayao.com/assets/img/social/oby-og-participations.png">
   <meta property="og:url" content="https://www.ouagabokouayao.com/participation.html">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_GB">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Participation — OUAGA Bokoua Yao">
   <meta name="twitter:description" content="Contexte, rôle établi, thématiques associées et sources officielles d'une participation du parcours de OUAGA Bokoua Yao.">
-  <meta name="twitter:image" content="https://www.ouagabokouayao.com/assets/img/social/oby-og-image.png">
+  <meta name="twitter:image" content="https://www.ouagabokouayao.com/assets/img/social/oby-og-participations.png">
   <link rel="icon" href="assets/img/identity/oby-favicon-officiel-32.png" sizes="32x32" type="image/png">
   <link rel="icon" href="assets/img/identity/oby-favicon-officiel-192.png" sizes="192x192" type="image/png">
   <link rel="icon" href="assets/img/identity/oby-favicon-officiel-512.png" sizes="512x512" type="image/png">
   <link rel="apple-touch-icon" href="assets/img/identity/oby-favicon-officiel-192.png">
-  <link rel="stylesheet" href="assets/css/style.css?v=oby-v3-12">
+  <link rel="stylesheet" href="assets/css/style.min.css?v=oby-v4-1">
+  <link rel="preload" href="assets/data/participations-oby.json?v=oby-v4-1" as="fetch" type="application/json" crossorigin="anonymous">
   <script defer src="assets/js/audience-oby.js?v=oby-audience-cf1"></script>
 </head>
 <body data-page="interventions">
@@ -32,7 +38,7 @@
     <div class="header-inner">
       <a class="brand brand-official" href="index.html" aria-label="OBY — OUAGA Bokoua Yao — Accueil">
         <picture>
-          <source srcset="assets/img/identity/oby-monogramme-officiel-mobile.webp" media="(max-width: 640px)" width="256" height="256">
+          <source srcset="assets/img/identity/oby-monogramme-officiel-132.webp" media="(max-width: 640px)" width="132" height="132">
           <img src="assets/img/identity/oby-logo-officiel-header.webp" alt="OBY — OUAGA Bokoua Yao" width="585" height="227">
         </picture>
       </a>
@@ -50,7 +56,7 @@
               <li><a href="experiences-professionnelles.html">Expériences professionnelles</a></li>
               <li><a href="interventions.html">Participations &amp; événements</a></li>
               <li><a href="distinctions-bourses.html">Bourses, distinctions &amp; accompagnements</a></li>
-              <li><a href="ecosysteme.html">Réseaux, engagements &amp; initiatives</a></li>
+              <li><a href="ecosysteme.html">Réseaux &amp; engagements</a></li>
             </ul>
           </li>
           <li class="nav-item nav-group">
@@ -89,33 +95,39 @@
           </li>
           <li class="nav-item"><a class="nav-link nav-cta" href="contact.html">Contact</a></li>
         </ul>
+        <div class="nav-langues" role="group" aria-label="Langue du site"><span class="langue-active" aria-current="true" lang="fr"><span aria-hidden="true">FR</span><span class="visually-hidden">Français</span></span><span class="langue-filet" aria-hidden="true">|</span><a href="en/event.html" lang="en" hreflang="en" data-langue-lien><span aria-hidden="true">EN</span><span class="visually-hidden">English</span></a></div>
       </nav>
     </div>
   </header>
 
-  <main id="contenu" tabindex="-1" data-participation>
+  <main id="contenu" class="en-attente" tabindex="-1" data-participation>
     <section class="page-hero">
       <div class="section-inner">
-        <div class="eyebrow"><a class="text-link light" href="interventions.html">Participations</a></div>
+        <div class="eyebrow"><a class="text-link light" href="interventions.html"><span aria-hidden="true">←&nbsp;</span>Toutes les participations</a></div>
         <h1 data-participation-titre>Participation</h1>
         <p class="meta" data-participation-meta></p>
-        <p data-participation-resume>Chargement de la fiche…</p>
+        <p data-participation-resume></p>
+        <p class="attente" data-attente>Chargement…</p>
+        <noscript><p>Cette page a besoin de JavaScript. <a class="text-link light" href="interventions.html">Voir toutes les participations</a></p></noscript>
+        <div class="actions" data-participation-retour hidden><a class="button primary" href="interventions.html">Voir toutes les participations</a><a class="button secondary" href="recherche.html">Chercher dans le site</a></div>
       </div>
     </section>
 
     <section class="section">
       <div class="section-inner">
-        <div data-participation-contexte></div>
+        <div class="fiche-corps">
+          <div data-participation-contexte></div>
+          <aside data-participation-couverture aria-label="Photographies de l’événement" hidden></aside>
+        </div>
         <p class="empty-state" data-participation-vide hidden>Cette fiche n’a pas encore de contexte publié. Le parcours complet reste consultable depuis la page des participations.</p>
       </div>
     </section>
 
-    <section class="section ivory" data-participation-section-galerie hidden>
+    <section class="section ivory" data-participation-section-liees hidden>
       <div class="section-inner">
-        <div class="section-heading">
-          <div><div class="eyebrow">Traces</div><h2 class="section-title">Photographies de cette participation.</h2></div>
-        </div>
-        <div class="event-media-gallery" data-participation-galerie role="group" aria-label="Photographies de la participation"></div>
+        <h2 class="section-title">Dans le même domaine</h2>
+        <p class="lead" data-participation-domaine></p>
+        <div class="fiches-liees" data-participation-liees></div>
       </div>
     </section>
 
@@ -129,7 +141,7 @@
           <a class="card" href="mediatheque.html"><span class="tagline">Médiathèque</span><h3>Voir les traces visuelles</h3><p>Les corpus photographiques classés par environnement.</p></a>
           <a class="card" href="travaux-publications.html"><span class="tagline">Travaux</span><h3>Lire les productions</h3><p>Les travaux et terrains que ces participations accompagnent.</p></a>
         </div>
-        <div class="actions"><a class="text-link" href="contact.html">Échanger sur ce sujet</a></div>
+        <div class="actions"><a class="text-link" href="contact.html#sollicitations">Échanger sur ce sujet</a><button class="button secondary" type="button" data-participation-partage hidden>Copier le lien à partager</button><span class="partage-etat" role="status" data-participation-partage-etat></span></div>
       </div>
     </section>
   </main>
@@ -137,18 +149,17 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-brand">
-        <img src="assets/img/identity/oby-logo-officiel-footer-sombre.webp" alt="OBY — OUAGA Bokoua Yao" width="257" height="135" loading="lazy">
-        <p>Site personnel professionnel, académique et intellectuel.</p>
+        <img src="assets/img/identity/oby-logo-officiel-pied.webp" alt="OBY — OUAGA Bokoua Yao" width="247" height="127" loading="lazy">
       </div>
       <div class="footer-links">
-        <div><h3>Profil</h3><a href="profil.html">Mon profil</a><a href="parcours-recits.html">Parcours en récits</a><a href="experiences-professionnelles.html">Expériences professionnelles</a><a href="interventions.html">Participations &amp; événements</a><a href="distinctions-bourses.html">Bourses, distinctions &amp; accompagnements</a><a href="ecosysteme.html">Réseaux, engagements &amp; initiatives</a></div>
+        <div><h3>Profil</h3><a href="profil.html">Mon profil</a><a href="parcours-recits.html">Parcours en récits</a><a href="experiences-professionnelles.html">Expériences professionnelles</a><a href="interventions.html">Participations &amp; événements</a><a href="distinctions-bourses.html">Bourses, distinctions &amp; accompagnements</a><a href="ecosysteme.html">Réseaux &amp; engagements</a></div>
         <div><h3>Expertise</h3><a href="axes-recherche.html">Domaines d’expertise</a><a href="expertise-missions-contributions.html">Missions &amp; contributions</a><a href="enseignement-transmission-accompagnement.html">Enseignement, transmission &amp; accompagnement</a></div>
         <div><h3>Travaux &amp; recherche</h3><a href="travaux-publications.html">Travaux &amp; publications</a><a href="recherche-droit-mer-golfe-guinee.html">Recherche : le droit de la mer dans le golfe de Guinée</a></div>
         <div><h3>Ressources &amp; exploration</h3><a href="bibliotheque-ressources.html">Bibliothèque &amp; ressources</a><a href="cartographie.html">Cartographie intellectuelle</a><a href="idees-analyses.html">Idées &amp; analyses</a><a href="carnet-idees.html">Carnet d’idées</a><a href="mediatheque.html">Médiathèque</a><a href="veille-agenda.html">Veille &amp; agenda</a><a href="recherche.html">Recherche dans le site</a></div>
       </div>
     </div>
-    <div class="footer-bottom"><div class="section-inner footer-bottom-inner"><span>© 2026 OUAGA Bokoua Yao — Site personnel professionnel, académique et intellectuel.</span><span class="footer-legal"><a href="contact.html">Contact</a><a href="mentions-legales.html">Mentions légales</a><a href="mailto:bokouaromeo225@gmail.com">Email public</a></span></div></div>
+    <div class="footer-bottom"><div class="section-inner footer-bottom-inner"><span>© 2026 OUAGA Bokoua Yao</span><span class="footer-legal"><a href="contact.html">Contact</a><a href="mentions-legales.html">Mentions légales</a><a href="mailto:bokouaromeo225@gmail.com">Email public</a></span></div></div>
   </footer>
-  <script src="assets/js/main.js?v=oby-v3-11"></script>
+  <script src="assets/js/main.js?v=oby-v4-1"></script><script src="assets/js/pages/participation.js?v=oby-v4-1"></script>
 </body>
 </html>

@@ -15,3 +15,9 @@
 .candidate-overview > div > :last-child,.candidate-proof > :last-child { margin-bottom:0; }
 .candidate-overview .candidate-proof { height:auto; border-left:3px solid #9a7630; padding:1.1rem 1.25rem; }
 @media (max-width:680px) { .candidate-overview { grid-template-columns:1fr; } }
+/* Sélecteur de langue, au bout de la navigation de la candidature. */
+.agc-nav .wrap { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0 1rem; }
+.agc-langues { display:inline-flex; align-items:center; gap:.35rem; font-size:.9rem; }
+.agc-langues a, .agc-langues .langue-active { display:inline-flex; align-items:center; min-height:44px; padding:0 .35rem; }
+.agc-langues .langue-active { font-weight:800; }
+.agc-langues .visually-hidden { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
